@@ -11,4 +11,10 @@ Sito Jekyll pubblicato con GitHub Pages. Si aggiorna da solo dal canale YouTube.
 
 I prodotti della vetrina Amazon in home si aggiungono e si tolgono in `_data/vetrina.yml`: le istruzioni sono in cima al file. Niente prezzi e niente foto prese da Amazon.
 
+## Annunci su Telegram
+
+`.github/workflows/telegram.yml` annuncia sul canale [@chronodaddy](https://t.me/chronodaddy) ogni nuovo Short («Orologio del Giorno») e ogni nuovo video, con due messaggi diversi. I testi sono in `scripts/telegram-text.mjs`, l'elenco di quelli già annunciati in `_data/telegram.json`. Serve il secret `TELEGRAM_BOT_TOKEN`: senza, non parte nulla. La domenica pomeriggio un giro resta acceso fino all'uscita del video delle 19:30.
+
+## Secret e prove
+
 Servono i secret `YT_API_KEY` e `YT_CHANNEL_ID`. Prove dello script: `npm test`.
