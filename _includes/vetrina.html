@@ -24,7 +24,12 @@
     {%- assign post = nil -%}
     {%- if i.video -%}{%- assign post = site.posts | where: "videoId", i.video | first -%}{%- endif %}
     <article class="shop-item">
-      {% if i.foto %}<img src="{{ i.foto | relative_url }}" alt="" loading="lazy">{% endif %}
+      {% if i.foto %}<img src="{{ i.foto | relative_url }}" alt="{{ i.foto_mostra | default: i.nome | escape }}" loading="lazy">
+      {% else %}<div class="shop-nophoto"><img src="{{ site.logo_image | relative_url }}" alt="" loading="lazy"></div>{% endif %}
+      <p class="shop-credit">
+        {%- if i.foto_mostra %}Nella foto: {{ i.foto_mostra | escape }}. {% endif -%}
+        {%- if i.foto_autore %}Foto: <a href="{{ i.foto_pagina | escape }}" target="_blank" rel="noopener">{{ i.foto_autore | escape }}</a>, <a href="{{ i.foto_licenza_link | escape }}" target="_blank" rel="noopener">{{ i.foto_licenza | escape }}</a>{% if i.foto_ritagliata %}, ritagliata{% endif %}{% endif -%}
+      </p>
       <h3>{{ i.nome | escape }}</h3>
       {% if i.nota %}<p class="meta">{{ i.nota | escape }}</p>{% endif %}
       <p class="shop-links">
