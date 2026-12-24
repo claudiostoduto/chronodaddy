@@ -1,10 +1,16 @@
 {%- comment -%} Vetrina Amazon: i prodotti sono in _data/vetrina.yml. Senza prodotti la sezione non compare. {%- endcomment -%}
 {%- assign items = site.data.vetrina | where_exp: "i", "i.nome" | where_exp: "i", "i.link" -%}
 {%- if items.size > 0 -%}
-<section class="band">
-  <div class="band-head"><h2>I miei consigli su Amazon</h2></div>
+<section class="band" data-carousel>
+  <div class="band-head">
+    <h2>I miei consigli su Amazon</h2>
+    <span class="arrows">
+      <button type="button" data-dir="-1" aria-label="Prodotti precedenti">‹</button>
+      <button type="button" data-dir="1" aria-label="Prodotti successivi">›</button>
+    </span>
+  </div>
   <p class="meta shop-note">In qualità di Affiliato Amazon io ricevo un guadagno dagli acquisti idonei.</p>
-  <div class="shop-grid">
+  <div class="carousel-track">
     {%- for i in items %}
     {%- assign href = i.link -%}
     {%- if href contains "amazon.it/" -%}

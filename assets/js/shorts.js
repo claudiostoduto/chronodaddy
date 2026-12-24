@@ -15,7 +15,7 @@ document.addEventListener("click", (e) => {
 });
 
 document.querySelectorAll("[data-carousel]").forEach((box) => {
-  const track = box.querySelector(".shorts-track");
+  const track = box.querySelector(".carousel-track");
   box.querySelectorAll("[data-dir]").forEach((b) =>
     b.addEventListener("click", () =>
       track.scrollBy({ left: Number(b.dataset.dir) * track.clientWidth * 0.8, behavior: "smooth" })

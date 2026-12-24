@@ -7,4 +7,4 @@
     · <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>
   </div>
 </footer>
-<script src="{{ '/assets/js/shorts.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/shorts.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
