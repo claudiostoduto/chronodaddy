@@ -47,3 +47,13 @@ test("estratto breve e senza parole tagliate", () => {
 test("data italiana", () => {
   assert.equal(y.romeDate("2026-07-01T22:30:00Z"), "2026-07-02");
 });
+
+test("testo scritto a mano: resta sotto la descrizione e diventa il riassunto", () => {
+  const out = y.renderPost(video({ title: "Panerai", description: "Descrizione." }), {
+    date: "2026-01-01",
+    extra: "Intro con [link](/video/) e **grassetto**.\n\n## Misure\n\n{{ site }}\n",
+  });
+  assert.match(out, /^excerpt: "Intro con link e grassetto\."$/m);
+  assert.match(out, /<p>Descrizione\.<\/p>\n\nIntro con \[link\]\(\/video\/\)[^]*\n\n## Misure\n/);
+  assert.ok(!out.includes("{{"));
+});
