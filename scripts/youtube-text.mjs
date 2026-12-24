@@ -150,11 +150,19 @@ export function frontMatter(fields) {
   return `---\n${body}\n---\n`;
 }
 
-/** Il file completo di un video. */
-export function renderPost(video, { date }) {
+/** Testo in Markdown scritto a mano: il primo paragrafo fa anche da riassunto per Google. */
+export function readExtra(markdown = "") {
+  const body = markdown.replace(/\r/g, "").trim().replace(/\{/g, "&#123;").replace(/\}/g, "&#125;");
+  const intro = body.split(/\n\s*\n/)[0].replace(/\[([^\]]*)\]\([^)]*\)/g, "$1").replace(/[*_`#]/g, "");
+  return { body, intro };
+}
+
+/** Il file completo di un video. `extra` è il testo di _testi/<videoId>.md, se c'è. */
+export function renderPost(video, { date, extra = "" }) {
   const s = video.snippet;
   const paragraphs = cleanDescription(s.description ?? "");
-  const html = toHtml(paragraphs);
+  const { body, intro } = readExtra(extra);
+  const html = [toHtml(paragraphs), body].filter(Boolean).join("\n\n");
   const title = cleanTitle(s.title);
   return (
     frontMatter({
@@ -168,7 +176,7 @@ export function renderPost(video, { date }) {
       thumbnail: bestThumb(s.thumbnails),
       tags: mergeTags(s.tags ?? [], hashtags(`${s.title} ${s.description ?? ""}`)).slice(0, 15),
       affiliate: /href="https?:\/\/(amzn\.to|link\.amazon|(www\.)?amazon\.)/i.test(html),
-      excerpt: makeExcerpt(paragraphs, title),
+      excerpt: makeExcerpt(intro ? [[intro]] : paragraphs, title),
     }) + `\n${html}\n`
   );
 }
