@@ -1,8 +1,8 @@
-Un TAG Heuer Monaco Dark Lord a 1.670 euro su Subito.it, un'etichetta sbagliata e una finta assistenza: la truffa e come ho riavuto i soldi.
+Un TAG Heuer Monaco Dark Lord su Subito.it, un'etichetta sbagliata e una finta assistenza: la truffa e come ho riavuto i soldi.
 
 ## L'annuncio
 
-L'orologio era un **TAG Heuer Monaco Dark Lord**, la versione tutta nera in PVD, in vendita a 2.000 euro. Dopo qualche controfferta l'accordo si chiude a 1.670 euro e pago con PayPal attraverso Subito. Il profilo del venditore sembrava affidabile.
+L'orologio era un **TAG Heuer Monaco Dark Lord**, la versione tutta nera in PVD. Dopo qualche messaggio ci accordiamo e pago con PayPal attraverso Subito. Il profilo del venditore sembrava affidabile.
 
 ## I segnali che qualcosa non andava
 
@@ -24,6 +24,6 @@ L'account del venditore era stato rubato: i truffatori cercano proprio i profili
 - Paga sempre con un metodo che ti protegge.
 - Non confermare mai la ricezione se non hai l'orologio in mano.
 - Controlla il dominio di mail e link, non la grafica.
-- Per orologi di questo valore preferisco un negozio, o comunque vedere l'orologio e parlare con chi vende.
+- Per orologi importanti preferisco un negozio, o comunque vedere l'orologio e parlare con chi vende.
 
 Purtroppo [ci hanno riprovato qualche mese dopo](/2025/11/19/hanno-cercato-di-truffarmi-di-nuovo-su-subito-it/). Se compri spesso online, leggi anche la mia [guida per comprare e vendere orologi in sicurezza](/2025/08/10/come-comprare-e-vendere-orologi-in-sicurezza-su-vinted-e-subito-it-guida-complet/).

@@ -5,7 +5,7 @@ La mia collezione di orologi ad aprile 2025, esclusi i Seiko: Citizen, Bulova, Y
 ## Gli orologi da usare senza pensieri
 
 - **Citizen Promaster Eco-Drive rosso**: lo metto al polso ed è già pronto. È il mio orologio per i lavori di casa e per il mare.
-- **Bulova Lunar Pilot da 45 mm**: uno dei primi acquisti. Sul mio polso ci sta al limite, e rende molto di più con un cinturino in gomma da pochi euro.
+- **Bulova Lunar Pilot da 45 mm**: uno dei primi acquisti. Sul mio polso ci sta al limite, e rende molto di più con un cinturino in gomma.
 - **Citizen Tsuyosa 37 mm verde**: il mio orologio da tutti i giorni. Il 40 mm per me era troppo spigoloso, [il 37 è la misura giusta](/2025/04/27/citizen-tsuyosa-37mm-la-misura-perfetta-per-me-si/).
 - **Citizen Promaster Marine**: quadrante giallo ocra, spesso e massiccio, con una comoda microregolazione.
 - **MoonSwatch Mission to Mercury**: leggerissimo e senza pretese, ma il cinturino originale non mi piace proprio.
@@ -16,7 +16,7 @@ Il **Glycine Combat Sub da 36 mm** è quello che mi ha stupito di più. Prima gu
 
 ## GMT, microbrand e vintage
 
-Lo **Yema Superman 500 GMT** ha un bracciale comodissimo, ma troppi riflessi sul vetro. L'**Hera Veliero** è [il mio unico microbrand](/2025/06/01/hera-veliero-hv220-il-mio-unico-microbrand-in-collezione/) di questo periodo e mi lega alla Sicilia, la terra di mia mamma e della mia compagna.
+Lo **Yema Superman 500 GMT** ha un bracciale comodissimo, ma troppi riflessi sul vetro. L'**Hera Veliero** è [il mio unico microbrand](/2025/06/01/hera-veliero-hv220-il-mio-unico-microbrand-in-collezione/) di questo periodo.
 
 Tra i vintage ci sono un Certina Blue Ribbon placcato oro, un Venus a carica manuale e un Vetta al quarzo, che dei tre è il mio preferito. Completa il gruppo un Bulova rettangolare in stile Tank.
 

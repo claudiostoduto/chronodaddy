@@ -1,8 +1,8 @@
-Rolex Datejust 1603: il mio primo Rolex è un vintage degli anni 70, e la referenza coincide con la mia data di nascita. Misure, bracciale e impressioni.
+Rolex Datejust 1603: il mio primo Rolex è un vintage degli anni 70 con la ghiera lavorata in acciaio. Misure, bracciale e impressioni.
 
-## 1603, come il 16 marzo
+## Perché proprio il 1603
 
-Ero partito con l'idea del 1601. Studiando le varie referenze ho trovato il **1603** e ho capito che era lui: sono nato il 16 marzo. L'ho preso a Milano da un venditore di vintage, dando in permuta un Omega Constellation.
+Ero partito con l'idea del 1601. Studiando le varie referenze ho trovato il **1603** e ho capito che era lui. L'ho preso da un venditore specializzato in vintage.
 
 ## Misure
 

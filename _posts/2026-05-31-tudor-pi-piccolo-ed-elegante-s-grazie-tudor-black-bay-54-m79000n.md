@@ -34,10 +34,10 @@ Il quadrante ha dettagli dorati e dal vivo tende al marrone, più che nelle foto
 
 La chiusura si regola in un attimo, ed è comodissima quando arriva il caldo. L'unico fastidio è lo scudetto della chiusura, che finisce sotto le unghie. L'ho usato anche con un cinturino in silicone, mentre con la pelle secondo me perde molto.
 
-## Nuovo o usato?
+## Con o senza bracciale?
 
-Quando ho girato il video, a maggio 2026, il listino era di **4.380 euro** con bracciale. Con gli sconti si trovava nuovo intorno a 3.650-3.700 euro e usato a circa 3.200. Il mio consiglio è di prenderlo con il bracciale, perché comprarlo dopo costa molto di più.
+Il mio consiglio è di prenderlo subito con il bracciale: è una delle cose migliori di questo orologio, e i cinturini si possono sempre aggiungere dopo.
 
 ## Perché l'ho scelto
 
-È il regalo per i miei 32 anni. Lo metto senza pensarci, dall'ufficio alla spesa, e insieme al [Rolex Explorer 36](/2026/04/26/rolex-explorer-i-124270-dopo-mesi-di-utilizzo-davvero-perfetto/) forma una coppia che si completa: uno discreto, l'altro sportivo.
+Lo metto senza pensarci in ogni situazione, e insieme al [Rolex Explorer 36](/2026/04/26/rolex-explorer-i-124270-dopo-mesi-di-utilizzo-davvero-perfetto/) forma una coppia che si completa: uno discreto, l'altro sportivo.

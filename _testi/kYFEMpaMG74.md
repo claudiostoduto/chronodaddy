@@ -1,4 +1,4 @@
-Seiko Samurai SRPF03K1: pesante e imponente con il suo bracciale, tutta un'altra cosa con un cinturino Tropic da circa 10 euro. Ecco come l'ho riscoperto.
+Seiko Samurai SRPF03K1: pesante e imponente con il suo bracciale, tutta un'altra cosa con un cinturino Tropic. Ecco come l'ho riscoperto.
 
 ## Comprato e poi dimenticato
 
@@ -25,4 +25,4 @@ Le **lancette a freccia**. Qui sono più coerenti che sul mio [SPB053J1](/2025/0
 
 Le versioni più recenti hanno una cassa più sottile. Questa è la precedente, più grossa e spigolosa: dipende dai gusti.
 
-È robusto e perfetto per l'estate con un bambino piccolo. Tanto che è finito tra i [9 orologi portati al mare](/2025/08/03/i-9-orologi-che-porto-al-mare-d-estate-la-mia-summer-watch-collection-2025/).
+È robusto e perfetto per l'estate, tanto che è finito tra i [9 orologi portati al mare](/2025/08/03/i-9-orologi-che-porto-al-mare-d-estate-la-mia-summer-watch-collection-2025/).

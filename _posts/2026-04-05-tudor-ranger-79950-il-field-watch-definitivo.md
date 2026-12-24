@@ -43,4 +43,4 @@ Li ho provati entrambi con il quadrante nero, e il 36 mi sembrava troppo piccolo
 
 ## È un'alternativa al Rolex Explorer?
 
-Per me non è una copia: ha una storia e un carattere suoi. All'inizio del 2026 il listino era intorno ai 3.650 euro, circa la metà di un Explorer. Alla fine io l'Explorer l'ho preso, e lo racconto nella [recensione del 124270](/2026/04/26/rolex-explorer-i-124270-dopo-mesi-di-utilizzo-davvero-perfetto/).
+Per me non è una copia: ha una storia e un carattere suoi. Alla fine io l'Explorer l'ho preso, e lo racconto nella [recensione del 124270](/2026/04/26/rolex-explorer-i-124270-dopo-mesi-di-utilizzo-davvero-perfetto/).

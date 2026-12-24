@@ -2,7 +2,7 @@ Il Fathers Always Small Second racconta il legame tra un genitore e un figlio: c
 
 ## Il significato del quadrante
 
-I piccoli secondi a ore 6 rappresentano l'abbraccio di un genitore al proprio figlio. Un tema che con il nome Chronodaddy c'entra parecchio. L'ho visto dal vivo a Watches of Italy, a Milano, dove all'inizio mi ero fatto distrarre dal loro GMT.
+I piccoli secondi a ore 6 rappresentano l'abbraccio di un genitore al proprio figlio. L'ho visto dal vivo a Watches of Italy, dove all'inizio mi ero fatto distrarre dal loro GMT.
 
 Il quadrante è costruito su più livelli ed è, secondo me, uno dei migliori che abbia visto su un microbrand. La mia versione è quella marrone. Gli altri colori sono blu, bianco e nero.
 
@@ -21,8 +21,6 @@ L'unico vero difetto sono le **anse da 19 mm**, che riducono la scelta dei cintu
 
 In cambio è un orologio molto versatile: ufficio, pranzo della domenica, una serata elegante, ma anche qualcosa di più sportivo.
 
-## Quanto costa
-
-Quando ho girato il video il listino era di 930 euro, con il 10% di sconto sul primo ordine. Ti conviene controllare il prezzo attuale sul sito del marchio.
+## Per vederlo ancora
 
 Puoi vedere anche il suo [unboxing](/2025/12/29/il-regalo-in-ritardo-unboxing-fathers-always-small-second/) e il [weekend passato insieme all'HTD Aquatic Spaceboy](/2026/02/01/2-microbrand-e-via-per-il-weekend-htd-aquatic-spaceboy-e-father-always-small-sec/).
