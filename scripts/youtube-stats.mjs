@@ -6,7 +6,6 @@
  */
 import fs from "fs";
 import path from "path";
-import fetch from "node-fetch";
 
 const apiKey = process.env.YT_API_KEY;
 const channelId = process.env.YT_CHANNEL_ID;

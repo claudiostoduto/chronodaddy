@@ -1,0 +1,6 @@
+{%- assign p = include.post -%}
+<a class="video-card" href="{{ p.url | relative_url }}" data-search="{{ p.title | append: ' ' | append: p.tags | downcase | escape }}">
+  <img src="{{ p.thumbnail }}" alt="" width="640" height="360" loading="lazy">
+  <h3>{{ p.title | escape }}</h3>
+  <span class="meta">{% include data-it.html date=p.date %}</span>
+</a>

@@ -17,7 +17,7 @@ timezone: Europe/Rome
 
 plugins:
   - jekyll-sitemap
-  - jekyll-feed
+  - jekyll-redirect-from
 
 # Collections
 collections:
@@ -63,4 +63,3 @@ exclude:
   - package-lock.json
   - README.md
   - vendor
-  - assets/media-kit.pdf

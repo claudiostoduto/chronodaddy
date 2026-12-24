@@ -2,8 +2,8 @@
   "name": "chronodaddy-site",
   "private": true,
   "type": "module",
-  "dependencies": {
-    "fast-xml-parser": "^4.5.0",
-    "node-fetch": "^3.3.2"
+  "scripts": {
+    "sync": "node scripts/youtube-sync.mjs",
+    "test": "node --test scripts/*.test.mjs"
   }
 }
