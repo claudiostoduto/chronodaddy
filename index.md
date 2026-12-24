@@ -5,8 +5,7 @@ layout: default
 <div class="grid cols-2">
   <section class="card">
     <h1 class="h1">Chronodaddy</h1>
-    <p class="subtitle">
-    </p>
+    <p class="subtitle">Recensioni, confronti e collezioni di orologi, provati su un polso da 16,5 cm.</p>
 
     <div class="kpi">
       <div class="k">
