@@ -1,1 +1,4 @@
-/assets/img/Longines-3.pvt/**
+.DS_Store
+node_modules/
+_site/
+.jekyll-cache/
