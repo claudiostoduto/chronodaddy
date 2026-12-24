@@ -29,3 +29,11 @@ export function mergePhotos(saved, feed) {
   const kept = saved.filter((s) => !inFeed.has(s.id) && time(s.data) < oldest);
   return [...fresh, ...kept].sort((a, b) => time(b.data) - time(a.data)).slice(0, MAX_FOTO);
 }
+
+// Il formato si legge dai primi byte del file: il tipo dichiarato dal server non è affidabile.
+export function imageExt(bytes) {
+  if (bytes.toString("latin1", 0, 4) === "RIFF" && bytes.toString("latin1", 8, 12) === "WEBP") return "webp";
+  if (bytes[0] === 0xff && bytes[1] === 0xd8) return "jpg";
+  if (bytes.toString("latin1", 1, 4) === "PNG") return "png";
+  return null;
+}

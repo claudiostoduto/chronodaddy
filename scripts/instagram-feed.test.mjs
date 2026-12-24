@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { mergePhotos, photosFromFeed, MAX_FOTO } from "./instagram-feed.mjs";
+import { imageExt, mergePhotos, photosFromFeed, MAX_FOTO } from "./instagram-feed.mjs";
 
 const sizes = { medium: { mediaUrl: "https://cdn.example/a.webp" } };
 const post = (id, day, extra = {}) => ({
@@ -35,4 +35,10 @@ test("un feed di soli Reel non svuota il carosello, e il massimo è rispettato",
   const out = mergePhotos(old, { posts: [post("r", 20, { mediaType: "VIDEO" })] });
   assert.equal(out.length, MAX_FOTO);
   assert.equal(out[0].id, "s0");
+});
+
+test("il formato viene dai byte, e ciò che non è un'immagine è scartato", () => {
+  assert.equal(imageExt(Buffer.from("RIFF0000WEBPVP8 ")), "webp");
+  assert.equal(imageExt(Buffer.from([0xff, 0xd8, 0xff, 0xe0])), "jpg");
+  assert.equal(imageExt(Buffer.from("<html></html>")), null);
 });

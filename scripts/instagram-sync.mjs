@@ -2,7 +2,7 @@
 // Le foto vengono copiate in assets/instagram/, così chi visita il sito non contatta altri servizi.
 import fs from "node:fs";
 import path from "node:path";
-import { mergePhotos } from "./instagram-feed.mjs";
+import { imageExt, mergePhotos } from "./instagram-feed.mjs";
 
 const DATA = path.join("_data", "instagram.json");
 const DIR = path.join("assets", "instagram");
@@ -29,22 +29,25 @@ fs.mkdirSync(DIR, { recursive: true });
 
 const photos = [];
 for (const { src, ...p } of mergePhotos(saved, feed)) {
-  const file = path.join(DIR, `${p.id}.webp`);
-  if (!fs.existsSync(file)) {
+  let name = fs.readdirSync(DIR).find((f) => path.parse(f).name === p.id);
+  if (!name) {
     if (!src) continue;
     try {
       const res = await get(src);
-      if (res.headers.get("content-type") !== "image/webp") throw new Error("non è un'immagine WebP");
-      fs.writeFileSync(file, Buffer.from(await res.arrayBuffer()));
+      const bytes = Buffer.from(await res.arrayBuffer());
+      const ext = imageExt(bytes);
+      if (!ext) throw new Error(`formato non riconosciuto (${res.headers.get("content-type")})`);
+      name = `${p.id}.${ext}`;
+      fs.writeFileSync(path.join(DIR, name), bytes);
     } catch (e) {
       console.warn(`Foto ${p.id} saltata, riprovo al prossimo giro: ${e.message}`);
       continue;
     }
   }
-  photos.push({ ...p, foto: `/assets/instagram/${p.id}.webp` });
+  photos.push({ ...p, foto: `/assets/instagram/${name}` });
 }
 
 fs.writeFileSync(DATA, JSON.stringify(photos, null, 2) + "\n");
-const used = new Set(photos.map((p) => `${p.id}.webp`));
-for (const f of fs.readdirSync(DIR)) if (f.endsWith(".webp") && !used.has(f)) fs.unlinkSync(path.join(DIR, f));
+const used = new Set(photos.map((p) => path.basename(p.foto)));
+for (const f of fs.readdirSync(DIR)) if (!used.has(f)) fs.unlinkSync(path.join(DIR, f));
 console.log(`Foto di Instagram sul sito: ${photos.length}`);
