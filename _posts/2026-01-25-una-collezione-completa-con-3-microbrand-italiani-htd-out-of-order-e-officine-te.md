@@ -7,7 +7,7 @@ youtubeUrl: "https://www.youtube.com/watch?v=Xflx552pipQ"
 publishedAt: "2026-01-25T18:31:05Z"
 duration: "PT9M11S"
 thumbnail: "https://i.ytimg.com/vi/Xflx552pipQ/maxresdefault.jpg"
-tags: ["Out Of Order","microbrand italiani","orologi italiani","microbrand orologi","htd tennis","out of order settanta black","officine tecniche aquas","recensione microbrand","confronto orologi","orologi automatici","orologi meccanici","orologi sportivi","diver watch italiano","watch review italian","recensione orologi"]
+tags: ["microbrand italiani","orologi italiani","microbrand orologi","htd tennis","out of order settanta black","officine tecniche aquas","recensione microbrand","confronto orologi","orologi automatici","orologi meccanici","orologi sportivi","diver watch italiano","watch review italian","recensione orologi","italian watch brands"]
 affiliate: false
 excerpt: "In questo video mettiamo a confronto tre orologi di tre microbrand italiani molto interessanti:HTD Tennis, Out Of Order Settanta Black e Officine…"
 ---

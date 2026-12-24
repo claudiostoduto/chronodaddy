@@ -7,7 +7,7 @@ youtubeUrl: "https://www.youtube.com/watch?v=_ZvcyutC9XI"
 publishedAt: "2026-01-20T18:30:00Z"
 duration: "PT19M7S"
 thumbnail: "https://i.ytimg.com/vi/_ZvcyutC9XI/maxresdefault.jpg"
-tags: ["Rolex","rolex explorer","rolex explorer 124270","unboxing rolex","unboxing rolex explorer","rolex explorer 36mm","rolex 36mm","rolex sport watch","orologi rolex","orologio tool","orologio automatico","watch unboxing italian","recensione rolex","orologi di lusso","luxury watches"]
+tags: ["rolex explorer","rolex explorer 124270","unboxing rolex","unboxing rolex explorer","rolex explorer 36mm","rolex 36mm","rolex sport watch","orologi rolex","orologio tool","orologio automatico","watch unboxing italian","recensione rolex","orologi di lusso","luxury watches","watch review italian"]
 affiliate: false
 excerpt: "In questo video faccio l’unboxing del Rolex Explorer 124270, il ritorno alle dimensioni classiche da 36mm di uno degli orologi più iconici della storia…"
 ---
