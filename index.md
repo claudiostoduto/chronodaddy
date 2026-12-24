@@ -29,37 +29,6 @@ layout: default
       <a class="btn" href="https://www.youtube.com/@{{ site.youtube_handle }}" target="_blank" rel="noopener">Vai al canale YouTube</a>
       &nbsp; <a class="btn" href="{{ '/media-kit/' | relative_url }}">Media kit</a>
     </p>
-
-    <hr/>
-
-    <h2 style="margin:0 0 10px;">Ultimi video</h2>
-
-    <div class="post-list">
-      {% assign recent = site.posts | slice: 0, 8 %}
-      {% for post in recent %}
-        <a class="post-item" href="{{ post.url | relative_url }}" style="text-decoration:none">
-          <div class="thumb">
-            {% if post.thumbnail and post.thumbnail != "" %}
-              <img src="{{ post.thumbnail }}" alt="thumbnail">
-            {% else %}
-              <span class="meta">No thumb</span>
-            {% endif %}
-          </div>
-          <div>
-            <h3>{{ post.title }}</h3>
-            <div class="meta">
-              {{ post.date | date: "%-d %b %Y" }}
-              {% if post.tags and post.tags.size > 0 %}
-                · {% for t in post.tags %}#{{ t }} {% endfor %}
-              {% endif %}
-            </div>
-            {% if post.excerpt %}
-              <div class="meta" style="margin-top:6px;">{{ post.excerpt | strip_html | truncate: 110 }}</div>
-            {% endif %}
-          </div>
-        </a>
-      {% endfor %}
-    </div>
   </section>
 
   <aside class="card">
@@ -67,7 +36,7 @@ layout: default
     <h2 style="margin:0 0 6px;">Chi sono</h2>
     <p class="subtitle" style="margin-bottom:12px;">
     </p>
-    Un papà appassionato di orologi. Qui trovi tutti i video pubblicati sul canale.
+    Un papà appassionato di orologi. Ogni video del canale diventa qui un articolo, da leggere o da guardare.
 
     <hr/>
     <p style="margin:0;">
@@ -155,6 +124,27 @@ layout: default
 
   </aside>
 </div>
+
+<section class="band">
+  <div class="band-head"><h2>Ultimi video</h2><a href="{{ '/video/' | relative_url }}">Tutti i video</a></div>
+  <div class="video-grid">
+    {% for post in site.posts limit: 6 %}{% include video-card.html post=post %}{% endfor %}
+  </div>
+</section>
+
+<section class="band" data-carousel>
+  <div class="band-head">
+    <h2>Shorts</h2>
+    <a href="{{ '/shorts/' | relative_url }}">Tutti gli Shorts</a>
+    <span class="arrows">
+      <button type="button" data-dir="-1" aria-label="Shorts precedenti">‹</button>
+      <button type="button" data-dir="1" aria-label="Shorts successivi">›</button>
+    </span>
+  </div>
+  <div class="shorts-track">
+    {% for s in site.data.shorts limit: 15 %}{% include short-card.html short=s %}{% endfor %}
+  </div>
+</section>
 
 <script>
 (async function(){
