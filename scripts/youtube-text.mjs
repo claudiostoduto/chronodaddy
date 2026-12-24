@@ -150,8 +150,8 @@ export function frontMatter(fields) {
   return `---\n${body}\n---\n`;
 }
 
-/** Il file completo di un video. `oldTags` sono i tag messi a mano nei post già esistenti. */
-export function renderPost(video, { date, oldTags = [] }) {
+/** Il file completo di un video. */
+export function renderPost(video, { date }) {
   const s = video.snippet;
   const paragraphs = cleanDescription(s.description ?? "");
   const html = toHtml(paragraphs);
@@ -166,7 +166,7 @@ export function renderPost(video, { date, oldTags = [] }) {
       publishedAt: s.publishedAt,
       duration: video.contentDetails?.duration ?? "",
       thumbnail: bestThumb(s.thumbnails),
-      tags: mergeTags(oldTags, s.tags ?? [], hashtags(`${s.title} ${s.description ?? ""}`)).slice(0, 15),
+      tags: mergeTags(s.tags ?? [], hashtags(`${s.title} ${s.description ?? ""}`)).slice(0, 15),
       affiliate: /href="https?:\/\/(amzn\.to|link\.amazon|(www\.)?amazon\.)/i.test(html),
       excerpt: makeExcerpt(paragraphs, title),
     }) + `\n${html}\n`
