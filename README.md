@@ -11,6 +11,10 @@ Sito Jekyll pubblicato con GitHub Pages. Si aggiorna da solo dal canale YouTube.
 
 I prodotti della vetrina Amazon in home si aggiungono e si tolgono in `_data/vetrina.yml`: le istruzioni sono in cima al file. Niente prezzi e niente foto prese da Amazon.
 
+## Foto da Instagram
+
+`.github/workflows/instagram.yml` parte due volte al giorno e copia in `assets/instagram/` le ultime foto pubbliche di @chronodaddy, lette da [Behold](https://behold.so) con il codice `instagram_feed` di `_config.yml`. Reel e didascalie restano fuori. Il sito tiene le 12 foto più recenti. Una foto cancellata da Instagram sparisce da sola solo se è tra gli ultimi post: per le più vecchie, togli la sua voce da `_data/instagram.json`.
+
 ## Annunci su Telegram
 
 `.github/workflows/telegram.yml` annuncia sul canale [@chronodaddy](https://t.me/chronodaddy) ogni nuovo Short («Orologio del Giorno») e ogni nuovo video, con due messaggi diversi. I testi sono in `scripts/telegram-text.mjs`, l'elenco di quelli già annunciati in `_data/telegram.json`. Serve il secret `TELEGRAM_BOT_TOKEN`: senza, non parte nulla. La domenica pomeriggio un giro resta acceso fino all'uscita del video delle 19:30.

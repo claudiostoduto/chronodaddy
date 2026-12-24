@@ -131,6 +131,8 @@ layout: default
   </div>
 </section>
 
+{% include instagram.html %}
+
 <section class="band" data-carousel>
   <div class="band-head">
     <h2>Shorts</h2>
