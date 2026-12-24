@@ -1,0 +1,46 @@
+name: YouTube → Telegram
+
+on:
+  schedule:
+    # GitHub salta o ritarda molti avvii: chiederne tre all'ora aumenta quelli che partono davvero.
+    - cron: "7,27,47 * * * *"
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "Cosa fare"
+        type: choice
+        default: controllo
+        options:
+          - controllo   # verifica bot e canale, non pubblica nulla
+          - annuncia    # annuncia subito i video nuovi
+
+permissions:
+  contents: write
+
+# Un solo giro alla volta: due insieme potrebbero annunciare lo stesso video.
+concurrency:
+  group: telegram
+  cancel-in-progress: false
+
+jobs:
+  announce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355   # la domenica pomeriggio aspetta il video delle 19:30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main   # l'elenco degli annunci deve essere quello più recente, non quello di quando il giro è stato messo in coda
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Announce on Telegram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          YT_CHANNEL_ID: ${{ secrets.YT_CHANNEL_ID }}
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          node scripts/telegram-announce.mjs ${{ inputs.modo == 'controllo' && '--check' || '' }}
