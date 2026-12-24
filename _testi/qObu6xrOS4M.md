@@ -23,8 +23,6 @@ Il bracciale è trattato contro i graffi e la chiusura ha la microregolazione, c
 
 L'unica cosa che non mi convince è la **ghiera, poco leggibile**. Per il resto è il mio "full lume" dell'estate.
 
-## Prezzo
-
-Al momento del video il listino era di 750 euro con il cinturino in gomma, più 189 euro per il bracciale.
+## Dove rivederlo
 
 L'ho messo a confronto con altri due orologi nella [collezione di 3 microbrand italiani](/2026/01/25/una-collezione-completa-con-3-microbrand-italiani-htd-out-of-order-e-officine-te/). Insieme a lui era arrivato anche il [Longines Legend Diver da 36 mm](/2026/02/15/longines-legend-diver-36mm-finalmente-in-collezione/).

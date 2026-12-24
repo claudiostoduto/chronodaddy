@@ -32,9 +32,9 @@ Quadrante giallo che si vede da lontano, 300 metri di impermeabilità e una lumi
 
 Color terra rossa, compatto e sottile. È quello da mettere ogni giorno. Trovi tutti i dettagli nella [recensione dell'HTD Tennis](/2025/11/23/htd-tennis-il-daily-watch-che-cercavo-vale-davvero-il-pezzo/).
 
-## Quanto si spende
+## Perché funziona
 
-Ai prezzi di quando ho girato il video, a gennaio 2026, tutti e tre insieme restavano **sotto i 3.000 euro**. Con quella cifra si copre il mare, l'ufficio e la sera, con tre orologi che non si vedono spesso in giro.
+Insieme coprono il mare, l'ufficio e la sera, con tre orologi che non si vedono spesso in giro.
 
 ## Quale sceglierei?
 

@@ -14,7 +14,7 @@ Il **Seiko 5 Sports SRPD51K1** blu è stato il mio primo acquisto in assoluto ne
 
 ## La famiglia SKX
 
-L'**SKX011** arancione per me è speciale: 011 è il prefisso di Torino, la città in cui siamo nati io e mio figlio. [Gli ho dedicato un video](/2025/07/06/seiko-skx011-il-mio-orologio-preferito-ecco-perche-lo-amo/). Ci sono poi l'SKX171, che si vede poco in giro, e la coppia **SKXA47 e SKXA49**, uno nero e uno bianco.
+L'**SKX011** arancione per me è speciale. [Gli ho dedicato un video](/2025/07/06/seiko-skx011-il-mio-orologio-preferito-ecco-perche-lo-amo/). Ci sono poi l'SKX171, che si vede poco in giro, e la coppia **SKXA47 e SKXA49**, uno nero e uno bianco.
 
 ## I Turtle, la mia cassa preferita
 

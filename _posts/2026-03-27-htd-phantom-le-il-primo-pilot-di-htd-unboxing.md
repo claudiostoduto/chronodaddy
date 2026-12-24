@@ -28,7 +28,7 @@ La corona è firmata e all'interno c'è il **Miyota 9039**, automatico senza dat
 
 ## Il NATO bianco e nero
 
-Arriva con un NATO single pass bianco e nero. Da juventino la combinazione di colori mi piace parecchio. Sul mio polso piccolo l'ho trovato un po' corto. Un dettaglio da notare è che le barrette sono color acciaio e non nere.
+Arriva con un NATO single pass bianco e nero. La combinazione di colori mi piace parecchio. Sul mio polso piccolo l'ho trovato un po' corto. Un dettaglio da notare è che le barrette sono color acciaio e non nere.
 
 L'ho provato anche con un NATO verde e mi è piaciuto molto anche così.
 

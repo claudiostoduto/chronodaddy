@@ -1,4 +1,4 @@
-Ho montato una ghiera blu sul mio Omega Seamaster 300 da 36 mm: una modifica fatta in casa, da circa 100 euro, che gli ha dato una seconda vita.
+Ho montato una ghiera blu sul mio Omega Seamaster 300 da 36 mm: una modifica fatta in casa che gli ha dato una seconda vita.
 
 ## Perché cambiarla
 
@@ -8,7 +8,7 @@ Il mio Seamaster mid-size è degli anni 90 e aveva la ghiera in acciaio. Bella e
 
 ## Come ho trovato il pezzo
 
-La ghiera per la versione da 36 mm è difficile da reperire. Ho impostato degli avvisi e ho aspettato mesi, poi l'ho presa per circa **100 euro** spedita.
+La ghiera per la versione da 36 mm è difficile da reperire. Ho impostato degli avvisi e ho aspettato mesi prima di trovare quella giusta.
 
 ## Come l'ho montata
 

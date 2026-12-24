@@ -31,7 +31,7 @@ Sulla carta sono numeri che spaventano. Al polso però non c'è l'effetto matton
 
 ## I cinturini cambiano tutto
 
-Mi è arrivato con una gomma blu e il cinturino originale ormai secco. Sono passato prima da uno economico di Amazon, da circa 20 euro, e poi a un cinturino in pelle fatto su misura che si stringe **da 24 a 20 mm**. Su un polso piccolo la rastremazione fa una grande differenza.
+Mi è arrivato con una gomma blu e il cinturino originale ormai secco. Sono passato prima da uno comprato su Amazon e poi a un cinturino in pelle fatto su misura che si stringe **da 24 a 20 mm**. Su un polso piccolo la rastremazione fa una grande differenza.
 
 ## La lente sulla data
 
@@ -39,4 +39,4 @@ Mi è arrivato con una gomma blu e il cinturino originale ormai secco. Sono pass
 
 ## Lo consiglio?
 
-Sì, di secondo polso e al prezzo giusto. Ma va provato prima, perché le foto e le misure non raccontano come veste. Sono così soddisfatto che l'ho scelto come [orologio dell'anno 2025](/2025/12/31/my-watch-of-the-year-2025-cosa-mi-ha-emozionato-di-piu/). Se vuoi vedere il giorno in cui è arrivato, c'è l'[unboxing](/2025/09/02/ho-comprato-il-mio-primo-panerai-unboxing-asmr-pam00104/).
+Sì, anche di secondo polso. Ma va provato prima, perché le foto e le misure non raccontano come veste. Sono così soddisfatto che l'ho scelto come [orologio dell'anno 2025](/2025/12/31/my-watch-of-the-year-2025-cosa-mi-ha-emozionato-di-piu/). Se vuoi vedere il giorno in cui è arrivato, c'è l'[unboxing](/2025/09/02/ho-comprato-il-mio-primo-panerai-unboxing-asmr-pam00104/).

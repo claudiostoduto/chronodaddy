@@ -18,7 +18,7 @@ HTD Hesagraph Dollarone: quadrante verde, movimento Sellita a carica manuale e t
 
 ## Come è arrivato in collezione
 
-L'avevo provato dal vivo a Milano e mi era rimasto in testa. Quando ho girato il video non era più disponibile da nuovo, quindi l'ho preso da un appassionato in Liguria. Volevo un quadrante verde, e questo ha una finitura soleil che cambia molto con la luce.
+L'avevo provato dal vivo e mi era rimasto in testa. Quando ho girato il video non era più disponibile da nuovo, quindi l'ho preso di secondo polso da un appassionato. Volevo un quadrante verde, e questo ha una finitura soleil che cambia molto con la luce.
 
 ## Misure e movimento
 

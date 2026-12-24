@@ -1,8 +1,8 @@
-TAG Heuer Aquaracer Calibre 5 da 43 mm: un cinturino da meno di 9 euro ha trasformato un orologio che usavo poco. Misure, vestibilità e un consiglio.
+TAG Heuer Aquaracer Calibre 5 da 43 mm: un semplice cinturino ha trasformato un orologio che usavo poco. Misure, vestibilità e un consiglio.
 
 ## L'orologio
 
-È stato il mio primo orologio di lusso. Ghiera in ceramica, quadrante nero a righe con dettagli gialli e 300 metri di impermeabilità. Il mio ha una storia particolare: era un premio per il **velista dell'anno 2020** e porta ancora le iniziali del premiato e il logo della vela.
+È stato il mio primo orologio di lusso. Ghiera in ceramica, quadrante nero a righe con dettagli gialli e 300 metri di impermeabilità. Il mio ha una storia particolare: nasce come **premio nel mondo della vela** e ne porta ancora il logo.
 
 ## 43 mm su un polso da 16,5 cm
 

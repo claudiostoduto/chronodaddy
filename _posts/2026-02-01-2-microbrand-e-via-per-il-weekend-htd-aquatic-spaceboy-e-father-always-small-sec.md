@@ -31,10 +31,8 @@ La corona del Fathers è più comoda da usare. Quella a vite dell'HTD dà più t
 
 ## Quando li ho usati
 
-Lo Spaceboy è l'orologio per lo sport, la montagna, il mare e le passeggiate con il cane. Il Fathers l'ho tenuto per le due cene. Hanno tutti e due la luminescenza.
+Lo Spaceboy è l'orologio per lo sport, la montagna e il mare. Il Fathers l'ho tenuto per le due cene. Hanno tutti e due la luminescenza.
 
-## Quanto costano
+## Per approfondire
 
-Al momento del video lo Spaceboy Mark 2 era intorno agli 850 euro e un Mark 1 usato si trovava tra 450 e 500. Il Fathers era a 930 euro, con il 10% di sconto sul primo ordine.
-
-Per approfondire ci sono la [recensione del Fathers](/2026/01/18/father-always-small-second-labbraccio-swiss-made-di-un-pap/) e il [video sullo Spaceboy](/2025/07/27/ho-aggiunto-un-altro-microbrand-nella-mia-collezione-htd-aquatic-spaceboy/).
+Ci sono la [recensione del Fathers](/2026/01/18/father-always-small-second-labbraccio-swiss-made-di-un-pap/) e il [video sullo Spaceboy](/2025/07/27/ho-aggiunto-un-altro-microbrand-nella-mia-collezione-htd-aquatic-spaceboy/).

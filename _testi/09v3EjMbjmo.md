@@ -5,10 +5,10 @@ Otto orologi in una custodia e uno al polso: ecco la mia selezione per l'estate 
 - **HTD Aquatic Spaceboy**: quello che parte al polso, l'unico con il suo bracciale
 - **MoonSwatch Mission to Mercury**: leggerissimo, con un Tropic nero
 - **King Seiko 5626**: l'elegante, per le cene
-- **Citizen Promaster Eco-Drive rosso**: sempre pronto, per la spiaggia e i giochi
+- **Citizen Promaster Eco-Drive rosso**: sempre pronto, per la spiaggia
 - **Seiko Samurai**: il jolly dell'ultimo minuto
 - **Seiko Turtle**: con il NATO verde, il suo abbinamento perfetto
-- **Hera Veliero**: in Sicilia non poteva mancare
+- **Hera Veliero**: sottile, con il bracciale a chicchi di riso
 - **Seiko SPB147J1**: quadrante marrone, forse poco estivo, ma mi piace troppo
 - **Mido Ocean Star GMT**: il mio [orologio dell'estate](/2025/06/22/mido-ocean-star-gmt-limited-il-mio-orologio-dell-estate-2025/)
 
@@ -26,4 +26,4 @@ Omega, TAG Heuer e Tudor. In viaggio preferisco orologi con cui posso stare più
 
 ## Ne servono davvero nove?
 
-Probabilmente no. Una versione ridotta sarebbe stata Promaster, Turtle, Aquatic e uno tra Mido e Veliero. Com'è andata davvero, compreso il controllo in aeroporto, lo racconto nelle [considerazioni dopo le vacanze](/2025/09/07/l-estate-con-9-orologi-considerazioni-post-vacanze/).
+Probabilmente no. Una versione ridotta sarebbe stata Promaster, Turtle, Aquatic e uno tra Mido e Veliero. Com'è andata davvero lo racconto nelle [considerazioni dopo le vacanze](/2025/09/07/l-estate-con-9-orologi-considerazioni-post-vacanze/).
