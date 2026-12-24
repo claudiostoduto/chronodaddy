@@ -9,6 +9,7 @@ logo_text: "Chronodaddy"
 youtube_handle: "chronodaddy"
 contact_email: "chronodaddy@mrclaus.xyz"
 logo_image: "/assets/img/logo.jpg"
+amazon_tag: "inst080-21"   # ID di Amazon Affiliati
 
 # Build
 markdown: kramdown

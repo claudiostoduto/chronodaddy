@@ -1,0 +1,20 @@
+# Vetrina Amazon in home, sotto gli Shorts. I prodotti compaiono in questo ordine.
+#
+# Per aggiungerne uno, copia un blocco e cambia i testi tra virgolette:
+#
+# - nome: "Nome del prodotto"
+#   link: "https://www.amazon.it/dp/XXXXXXXXXX"
+#   nota: "Una riga su perché lo consigli."
+#   video: "qPLDSfaH36M"
+#   foto: "/assets/vetrina/nome-foto.jpg"
+#
+# Obbligatori: nome e link. Il resto si può togliere.
+# - link: il link breve di Amazon Affiliati, oppure quello normale del prodotto (l'ID affiliato lo aggiunge il sito).
+# - video: l'id del video in cui ne parli, cioè la parte dopo "watch?v=".
+# - foto: solo foto tue, mai quelle di Amazon (le regole di Amazon Affiliati lo vietano).
+# Niente prezzi.
+
+- nome: "Cinturino Tropic in gomma"
+  link: "https://amzn.to/3GAelB9"
+  nota: "Morbido, a sgancio rapido e con una chiusura solida. Si taglia su misura."
+  video: "qPLDSfaH36M"

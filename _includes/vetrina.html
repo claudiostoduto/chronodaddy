@@ -1,0 +1,32 @@
+{%- comment -%} Vetrina Amazon: i prodotti sono in _data/vetrina.yml. Senza prodotti la sezione non compare. {%- endcomment -%}
+{%- assign items = site.data.vetrina | where_exp: "i", "i.nome and i.link" -%}
+{%- if items.size > 0 -%}
+<section class="band">
+  <div class="band-head"><h2>I miei consigli su Amazon</h2></div>
+  <p class="meta shop-note">In qualità di Affiliato Amazon io ricevo un guadagno dagli acquisti idonei.</p>
+  <div class="shop-grid">
+    {%- for i in items %}
+    {%- assign href = i.link -%}
+    {%- if href contains "amazon.it/" -%}
+      {%- comment -%} Link normale: tengo solo il codice prodotto e aggiungo l'ID affiliato. {%- endcomment -%}
+      {%- assign asin = "" -%}
+      {%- if href contains "/dp/" -%}{%- assign asin = href | split: "/dp/" | last -%}
+      {%- elsif href contains "/gp/product/" -%}{%- assign asin = href | split: "/gp/product/" | last -%}{%- endif -%}
+      {%- assign asin = asin | slice: 0, 10 -%}
+      {%- if asin != "" -%}{%- assign href = "https://www.amazon.it/dp/" | append: asin | append: "?tag=" | append: site.amazon_tag -%}{%- endif -%}
+    {%- endif -%}
+    {%- assign post = nil -%}
+    {%- if i.video -%}{%- assign post = site.posts | where: "videoId", i.video | first -%}{%- endif %}
+    <article class="shop-item">
+      {% if i.foto %}<img src="{{ i.foto | relative_url }}" alt="" loading="lazy">{% endif %}
+      <h3>{{ i.nome | escape }}</h3>
+      {% if i.nota %}<p class="meta">{{ i.nota | escape }}</p>{% endif %}
+      <p class="shop-links">
+        <a class="btn" href="{{ href | escape }}" target="_blank" rel="sponsored nofollow noopener" aria-label="Vedi su Amazon: {{ i.nome | escape }}">Vedi su Amazon</a>
+        {% if post %}<a class="meta" href="{{ post.url | relative_url }}">Ne parlo qui</a>{% endif %}
+      </p>
+    </article>
+    {%- endfor %}
+  </div>
+</section>
+{%- endif -%}
