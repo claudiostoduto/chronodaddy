@@ -38,10 +38,8 @@ Il cinturino NATO di serie è bello, ma passa sotto la cassa e la alza. Così si
 ## I due punti deboli
 
 - **Luminescenza scarsa**: di notte si legge poco, anche dopo una giornata al sole.
-- **Vetro minerale** e non zaffiro. Il mio però ha superato un'estate con un bambino piccolo senza un segno.
+- **Vetro minerale** e non zaffiro. Il mio però ha superato un'intera estate senza un segno.
 
-## Quanto costa
-
-A novembre 2025 il nuovo si trovava intorno ai 700 euro con gli sconti, e l'usato tra i 550 e i 600. Io l'ho preso su eBay dalla Germania, praticamente nuovo, a circa metà del listino.
+## Com'è andata a finire
 
 In seguito l'ho venduto e poi ricomprato: la storia continua in [l'avevo venduto, poi l'ho ricomprato](/2026/05/10/lavevo-venduto-poi-lho-ricomprato-hamilton-khaki-aviation-pioneer-mechanical-h76/).

@@ -28,7 +28,7 @@ In poco più di quattro minuti apro le due confezioni, mostro il contenuto e i d
 
 ## Com'è andata a finire con il Manta
 
-L'ho tenuto per un periodo e poi l'ho rivenduto praticamente alla stessa cifra a cui l'avevo comprato, circa 90 euro. Averlo provato non mi è dispiaciuto affatto. Ne parlo nel video su [come evitare di perdere soldi con gli orologi](/2025/08/24/compravendita-di-orologi-come-evitare-di-perdere-soldi-guida-per-non-spendere-in/), insieme agli altri numeri delle mie compravendite.
+L'ho tenuto per un periodo e poi l'ho rivenduto. Averlo provato non mi è dispiaciuto affatto. Di come compro e rivendo parlo nel video sulla [compravendita di orologi](/2025/08/24/compravendita-di-orologi-come-evitare-di-perdere-soldi-guida-per-non-spendere-in/).
 
 ## La passione per i Turtle
 
