@@ -145,6 +145,8 @@ layout: default
   </div>
 </section>
 
+{% include vetrina.html %}
+
 <script>
 (async function(){
   // KPI opzionali: se assets/channel-stats.json esiste, lo mostra.
