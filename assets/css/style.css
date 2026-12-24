@@ -452,7 +452,10 @@ hr{border:0;border-top:1px solid var(--line);margin:18px 0}
   display:flex;flex-direction:column;padding:16px;
   background:var(--card);border:1px solid var(--line);border-radius:14px;
 }
-.shop-item img{display:block;width:100%;aspect-ratio:4/3;object-fit:contain;background:#fff;border-radius:10px;margin-bottom:12px}
+.shop-item img{display:block;width:100%;aspect-ratio:4/3;object-fit:contain;background:#fff;border-radius:10px;margin-bottom:6px}
+.shop-item .shop-nophoto{display:grid;place-items:center;aspect-ratio:4/3;border-radius:10px;margin-bottom:6px;background:var(--bg)}
+.shop-item .shop-nophoto img{width:84px;aspect-ratio:1;margin:0;opacity:.55}
+.shop-credit{margin:0 0 10px;min-height:2.8em;font-size:11px;line-height:1.4;color:var(--muted)}
 .shop-item h3{margin:0 0 4px;font-size:16px;line-height:1.35}
 .shop-item .meta{margin:0}
 .shop-links{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:auto 0 0;padding-top:14px}

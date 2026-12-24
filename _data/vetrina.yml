@@ -11,38 +11,81 @@
 # Obbligatori: nome e link. Il resto si può togliere.
 # - link: il link breve di Amazon Affiliati, oppure quello normale del prodotto (l'ID affiliato lo aggiunge il sito).
 # - video: l'id del video in cui ne parli, cioè la parte dopo "watch?v=".
-# - foto: solo foto tue, mai quelle di Amazon (le regole di Amazon Affiliati lo vietano).
+# - foto: foto tue o con licenza libera, mai quelle di Amazon (le regole di Amazon Affiliati lo vietano).
+#   Per le foto di altri compila anche foto_autore, foto_pagina, foto_licenza e foto_licenza_link.
+# - foto_mostra: cosa si vede nella foto, se non è proprio il prodotto in vendita.
 # Niente prezzi.
 
 - nome: "Citizen Promaster NY0040"
   link: "https://www.amazon.it/dp/B0006FL72E"
   nota: "Subacqueo automatico."
   video: "EpHc5uXreuM"
+  foto: "/assets/vetrina/citizen-ny0040.jpg"
+  foto_ritagliata: true
+  foto_autore: "svefo"
+  foto_pagina: "https://commons.wikimedia.org/wiki/File:Diverswatch2.jpg"
+  foto_licenza: "pubblico dominio"
+  foto_licenza_link: "https://commons.wikimedia.org/wiki/File:Diverswatch2.jpg"
 
 - nome: "GMT-Master 1675 – The Gilt Era"
   link: "https://www.amazon.it/dp/B0G3X9Y6XJ"
   nota: "Libro sul Rolex GMT-Master 1675."
+  foto: "/assets/vetrina/rolex-gmt-master-1675.jpg"
+  foto_ritagliata: true
+  foto_mostra: "un Rolex GMT-Master 1675"
+  foto_autore: "Thierry Mostra-store"
+  foto_pagina: "https://commons.wikimedia.org/wiki/File:30-Rolex-GMT-Master-Pepsi-mostra-store-aix-1675.jpg"
+  foto_licenza: "CC BY-SA 4.0"
+  foto_licenza_link: "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
 
 - nome: "Collezione Rolex"
   link: "https://www.amazon.it/dp/B0H5TQDY2B"
   nota: "Libro di Clément Mazarian e Henry Leutwyler, copertina rigida."
+  foto: "/assets/vetrina/rolex-day-date.jpg"
+  foto_ritagliata: true
+  foto_mostra: "alcuni Rolex Day-Date"
+  foto_autore: "Kevin Sweeney"
+  foto_pagina: "https://commons.wikimedia.org/wiki/File:Rolex_Day-Date_Lacquered_Stella_Dial.jpg"
+  foto_licenza: "CC0"
+  foto_licenza_link: "https://creativecommons.org/publicdomain/zero/1.0/deed.it"
 
 - nome: "Timex Expedition Field"
   link: "https://www.amazon.it/dp/B0HGM2H1G5"
   nota: "36,5 mm, quadrante nero e cinturino in tessuto."
+  foto: "/assets/vetrina/timex-expedition-scout.jpg"
+  foto_ritagliata: true
+  foto_mostra: "un Timex Expedition Scout, modello simile"
+  foto_autore: "Clyde94"
+  foto_pagina: "https://commons.wikimedia.org/wiki/File:Timex_Expedition_Scout.jpg"
+  foto_licenza: "CC BY-SA 4.0"
+  foto_licenza_link: "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
 
 - nome: "Timex M79"
   link: "https://www.amazon.it/dp/B0CWJC2S5B"
   nota: "38 mm, automatico."
+  foto: "/assets/vetrina/timex-q.jpg"
+  foto_ritagliata: true
+  foto_mostra: "un Timex Q Reissue, modello simile"
+  foto_autore: "EMore98"
+  foto_pagina: "https://commons.wikimedia.org/wiki/File:Timex_Q_Reissue_ref._TW2V32100.jpg"
+  foto_licenza: "CC BY-SA 4.0"
+  foto_licenza_link: "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
 
-- nome: "Citizen automatico da uomo"
+- nome: "Citizen Promaster in titanio"
   link: "https://www.amazon.it/dp/B0BJLB331T"
+  nota: "Subacqueo automatico, 200 m, quadrante blu."
 
 - nome: "Citizen NB6025-59H"
   link: "https://www.amazon.it/dp/B0C6QDC6BL"
-  nota: "Automatico."
+  nota: "Subacqueo automatico in titanio nero."
 
 - nome: "Cinturino Tropic in gomma"
   link: "https://amzn.to/3GAelB9"
   nota: "Morbido, a sgancio rapido e con una chiusura solida. Si taglia su misura."
   video: "qPLDSfaH36M"
+  foto: "/assets/vetrina/cinturino-diver.jpg"
+  foto_mostra: "un cinturino da sub, modello simile"
+  foto_autore: "Francis Flinch"
+  foto_pagina: "https://commons.wikimedia.org/wiki/File:Polyurethane_watch_strap_on_a_diving_watch.jpg"
+  foto_licenza: "CC0"
+  foto_licenza_link: "https://creativecommons.org/publicdomain/zero/1.0/deed.it"
