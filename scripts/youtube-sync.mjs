@@ -5,6 +5,7 @@
  *  - ogni Short finisce in _data/shorts.json, da cui nascono il carosello e la pagina /shorts/
  *
  * Se su YouTube cambi titolo, descrizione o tag, l'articolo si aggiorna da solo.
+ * Se esiste _testi/<videoId>.md, quel testo viene aggiunto sotto la descrizione e non si perde mai.
  * Per modificare un articolo a mano, togli la riga `auto: true`: lo script non lo tocca più.
  *
  * Richiede i secret YT_API_KEY e YT_CHANNEL_ID.
@@ -20,6 +21,7 @@ if (!apiKey || !channelId) {
 }
 
 const POSTS = "_posts";
+const TEXTS = "_testi";
 const SHORTS = path.join("_data", "shorts.json");
 
 async function api(resource, params) {
@@ -92,7 +94,9 @@ for (const v of ready.filter((v) => !shortIds.has(v.id))) {
   if (!old && fs.existsSync(target)) {
     throw new Error(`Esiste già ${target} per un altro video`);
   }
-  const text = renderPost(v, { date });
+  const extraFile = path.join(TEXTS, `${v.id}.md`);
+  const extra = fs.existsSync(extraFile) ? fs.readFileSync(extraFile, "utf8") : "";
+  const text = renderPost(v, { date, extra });
   if (text === old?.text) continue;
   fs.writeFileSync(target, text);
   count[old ? "aggiornati" : "nuovi"]++;
