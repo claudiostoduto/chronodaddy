@@ -1,0 +1,18 @@
+{%- comment -%} Foto di Instagram: _data/instagram.json lo scrive scripts/instagram-sync.mjs. Senza foto la sezione non compare. {%- endcomment -%}
+{%- if site.data.instagram.size > 0 -%}
+<section class="band" data-carousel>
+  <div class="band-head">
+    <h2>Instagram</h2>
+    <a href="https://www.instagram.com/chronodaddy" target="_blank" rel="noopener">Tutte le foto</a>
+    <span class="arrows">
+      <button type="button" data-dir="-1" aria-label="Foto precedenti">‹</button>
+      <button type="button" data-dir="1" aria-label="Foto successive">›</button>
+    </span>
+  </div>
+  <div class="carousel-track">
+    {%- for f in site.data.instagram %}
+    <a class="insta-photo" href="{{ f.link | escape }}" target="_blank" rel="noopener"><img src="{{ f.foto | relative_url }}" alt="Foto del {{ f.data | date: '%d/%m/%Y' }}, apri su Instagram" loading="lazy"></a>
+    {%- endfor %}
+  </div>
+</section>
+{%- endif -%}

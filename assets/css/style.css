@@ -434,6 +434,8 @@ hr{border:0;border-top:1px solid var(--line);margin:18px 0}
 .carousel-track .short-card{flex:0 0 172px;scroll-snap-align:start}
 .shorts-grid{display:grid;gap:20px 14px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
 .short-card{display:block;min-width:0;text-decoration:none}
+.carousel-track .insta-photo{flex:0 0 220px;scroll-snap-align:start}
+.insta-photo img{width:100%;aspect-ratio:4/5;display:block;object-fit:cover;border-radius:12px;background:var(--card)}
 .short-thumb{
   position:relative;display:block;aspect-ratio:9/16;overflow:hidden;
   border-radius:14px;border:1px solid var(--line);background:var(--card);
