@@ -1,0 +1,22 @@
+HTD Hesagraph Cannoli prima serie: l'unboxing del cronografo che ho cercato a lungo, con il movimento Seagull ST19 a carica manuale.
+
+## Perché ci tenevo tanto
+
+Sono un grande fan di HTD e questo è un pezzo della storia del marchio: il **primo Cannoli**, quello con il movimento Seagull ST19. Le versioni con questo calibro sono difficili da trovare, quindi sono ancora più contento di averne trovato uno.
+
+L'ho preso di secondo polso da un appassionato che sapeva bene cosa stava vendendo ed è stato molto trasparente. In questo mondo gli incontri così fanno la differenza.
+
+## Cosa c'è nella confezione
+
+- la scatola HTD di prima generazione
+- manuale e garanzia
+- il cinturino originale made in Italy
+- la chiusura deployante
+
+## Le prime impressioni
+
+L'ho caricato, ho provato il cronografo e l'ho messo subito al polso, anche se la chiusura era ancora da regolare. Mi è piaciuto moltissimo il vetro. È anche un orologio che si presta a giocare con i cinturini.
+
+## E dopo qualche mese?
+
+Questo è un video a caldo, girato appena arrivato il pacco. Per un parere più ragionato c'è la [recensione dell'Hesagraph Cannoli](/2026/05/24/htd-hesagraph-cannoli-prima-serie-vale-ancora-la-pena/). Se vuoi confrontarlo con una versione più recente, guarda l'[Hesagraph Dollarone](/2026/02/08/htd-hesagraph-dollarone-finalmente-mio/), che monta un movimento Sellita.
