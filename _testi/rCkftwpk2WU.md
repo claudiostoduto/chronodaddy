@@ -1,8 +1,8 @@
-Il Seiko SKX011 è l'orologio a cui sono più affezionato: quadrante arancione, calibro 7S26 e un numero che per un torinese è speciale.
+Il Seiko SKX011 è l'orologio a cui sono più affezionato: quadrante arancione, calibro 7S26 e un bracciale Jubilee che gli ha cambiato carattere.
 
 ## Perché proprio lo 011
 
-Sono nato a Torino e 011 è il prefisso telefonico della mia città. Ho cercato apposta l'**SKX011J1** e non il più comune SKX007 o lo 009. È un pensiero legato alla mia città e un orologio che un giorno vorrei lasciare a mio figlio.
+Ho cercato apposta l'**SKX011J1** e non il più comune SKX007 o lo 009. A questa referenza sono affezionato.
 
 L'ho preso di secondo polso, con un cinturino nero in stile racing dalle impunture arancioni.
 
@@ -23,4 +23,4 @@ No. È un diver, ma in piscina e al mare preferisco usare altri orologi. Questo 
 
 ## Se dovessi tenerne uno solo
 
-Quando ho girato il video, a luglio 2025, la risposta era lui. Non per il valore economico, ma per quello che rappresenta. Lo trovi insieme agli altri nella [collezione Seiko di marzo 2025](/2025/03/30/la-mia-collezione-seiko-marzo-2025-sotc-seiko/).
+Quando ho girato il video, a luglio 2025, la risposta era lui. È quello a cui sono più legato. Lo trovi insieme agli altri nella [collezione Seiko di marzo 2025](/2025/03/30/la-mia-collezione-seiko-marzo-2025-sotc-seiko/).

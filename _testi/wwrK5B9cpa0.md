@@ -15,11 +15,9 @@ Il **Seiko SPB147J1** non l'ho portato in acqua: era di secondo polso e non avev
 
 Io soffro il sudore, quindi d'estate vince il **NATO**, seguito dal nylon. La gomma va bene ma non sempre, la pelle solo la sera. Avere quasi tutti gli orologi con le anse da 20 mm aiuta molto, perché i cinturini si scambiano.
 
-## In aeroporto con nove orologi
+## Se viaggi in aereo con tanti orologi
 
-All'andata nessun problema. Al ritorno, a Palermo, mi hanno fermato e mi hanno chiesto perché ne avessi così tanti. Avevo con me le ricevute e si è risolto tutto con tranquillità, ma con un bambino piccolo ne avrei fatto a meno.
-
-Il mio consiglio è di salvare le ricevute d'acquisto in una cartella sul telefono.
+Può capitare che ai controlli ti chiedano perché ne hai così tanti. Il mio consiglio è di salvare le ricevute d'acquisto in una cartella sul telefono.
 
 ## Cosa farò la prossima volta
 

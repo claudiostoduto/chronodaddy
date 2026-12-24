@@ -2,7 +2,7 @@ Un regalo di Natale in ritardo: unboxing del mio primo Fathers, l'Always Small S
 
 ## Un marchio che parla di padri e figli
 
-L'idea di Fathers è quella di un orologio da lasciare a chi verrà dopo. Mi chiamo Chronodaddy e l'idea di lasciare a mio figlio qualcosa di concreto mi è molto vicina.
+L'idea di Fathers è quella di un orologio da lasciare a chi verrà dopo. È un concetto semplice, e si ritrova anche nella confezione.
 
 ## Cosa c'è nella scatola
 

@@ -1,4 +1,4 @@
-Seiko SPB053J1 con un cinturino in gomma da 18,99 euro: come ho reso più comodo ed estivo un diver che portavo solo con il bracciale.
+Seiko SPB053J1 con un cinturino in gomma blu: come ho reso più comodo ed estivo un diver che portavo solo con il bracciale.
 
 ## Il problema con il caldo
 
@@ -6,7 +6,7 @@ D'estate il polso si gonfia e i bracciali diventano fastidiosi. L'SPB053J1, rivi
 
 ## Il cinturino
 
-Cercavo una gomma **morbida**, perché molti Tropic economici sono duri. Ne ho trovato uno su Amazon, a marchio Ulcro, in un blu che si abbina perfettamente al quadrante. Ha lo sgancio rapido e una chiusura deployante solida, migliore di tante chiusure originali.
+Cercavo una gomma **morbida**, perché molti Tropic sono duri. Ne ho trovato uno su Amazon, a marchio Ulcro, in un blu che si abbina perfettamente al quadrante. Ha lo sgancio rapido e una chiusura deployante solida, migliore di tante chiusure originali.
 
 L'ho comprato io, non è una sponsorizzazione.
 
@@ -25,4 +25,4 @@ Il cinturino parte largo e si stringe molto, quindi snellisce l'orologio. L'ho t
 
 ## Una nota finale
 
-Più avanti l'SPB053J1 l'ho venduto, e in perdita: lo avevo pagato troppo. Lo racconto nel video sulla [compravendita di orologi](/2025/08/24/compravendita-di-orologi-come-evitare-di-perdere-soldi-guida-per-non-spendere-in/). La lezione sul cinturino però resta, e l'ho applicata anche al [Seiko Presage](/2025/06/29/seiko-srpe45j1-come-cambia-con-un-nuovo-cinturino-piu-versatile-e-ancora-piu-ico/).
+Più avanti l'SPB053J1 l'ho venduto. Di come compro e rivendo parlo nel video sulla [compravendita di orologi](/2025/08/24/compravendita-di-orologi-come-evitare-di-perdere-soldi-guida-per-non-spendere-in/). La lezione sul cinturino però resta, e l'ho applicata anche al [Seiko Presage](/2025/06/29/seiko-srpe45j1-come-cambia-con-un-nuovo-cinturino-piu-versatile-e-ancora-piu-ico/).

@@ -4,7 +4,7 @@ Tudor Black Bay 79220B: il mio primo Tudor, con la rosa sul quadrante e il calib
 
 È l'ultima serie del Black Bay 41 con il **calibro ETA 2824**, prima del passaggio ai movimenti di manifattura. È anche l'ultima con la **rosa Tudor** sul quadrante, poi sostituita dallo scudo. Il mio è del 2015.
 
-Il movimento ETA ha un altro vantaggio: è più semplice ed economico da revisionare.
+Il movimento ETA ha un altro vantaggio: è più semplice da revisionare.
 
 ## Come veste
 
@@ -12,7 +12,7 @@ Con un polso da 16,5 cm temevo i 41 mm. Invece lo spessore è contenuto e il fon
 
 ## Il bracciale
 
-La versione 79220B era venduta con un cinturino in pelle. Io ho montato un **Jubilee di Uncle Straps** con finali pieni, che scende da 22 a 18 mm. Al polso è comodo, anche se per quello che costa mi aspettavo una chiusura migliore.
+La versione 79220B era venduta con un cinturino in pelle. Io ho montato un **Jubilee di Uncle Straps** con finali pieni, che scende da 22 a 18 mm. Al polso è comodo, anche se mi aspettavo una chiusura migliore.
 
 ## Il difetto
 

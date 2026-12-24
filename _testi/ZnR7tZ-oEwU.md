@@ -1,4 +1,4 @@
-Seiko Presage SRPE45J1 "Mojito": è bastato un cinturino verde da 15 euro per trasformare un orologio che in sei mesi avevo indossato solo due volte.
+Seiko Presage SRPE45J1 "Mojito": è bastato un cinturino verde per trasformare un orologio che in sei mesi avevo indossato solo due volte.
 
 ## L'orologio
 
