@@ -9,13 +9,13 @@ duration: "PT7M9S"
 thumbnail: "https://i.ytimg.com/vi/dImIN5hgToQ/maxresdefault.jpg"
 tags: ["omega seamaster 300","omega seamaster","cambio ghiera omega","bezel swap omega","omega diver","orologi subacquei","personalizzazione orologi","modding orologi","watch mod","omega tool watch","diver watch","watch enthusiast","orologi automatici","chronodaddy","recensioniorologi"]
 affiliate: false
-excerpt: "Ho montato una ghiera blu sul mio Omega Seamaster 300 da 36 mm: una modifica fatta in casa, da circa 100 euro, che gli ha dato una seconda vita."
+excerpt: "Ho montato una ghiera blu sul mio Omega Seamaster 300 da 36 mm: una modifica fatta in casa che gli ha dato una seconda vita."
 ---
 
 <p>In questo video ti porto con me nel cambio ghiera del mio Omega Seamaster 300. Un intervento di personalizzazione molto richiesto dagli appassionati, che può trasformare completamente il carattere di uno degli iconici diver di Omega.<br>
 Vediamo passo passo cosa serve, le attenzioni da avere, il montaggio e soprattutto il risultato finale al polso. Se ami gli orologi subacquei, le modifiche e il fai da te consapevole, questo video fa per te.</p>
 
-Ho montato una ghiera blu sul mio Omega Seamaster 300 da 36 mm: una modifica fatta in casa, da circa 100 euro, che gli ha dato una seconda vita.
+Ho montato una ghiera blu sul mio Omega Seamaster 300 da 36 mm: una modifica fatta in casa che gli ha dato una seconda vita.
 
 ## Perché cambiarla
 
@@ -25,7 +25,7 @@ Il mio Seamaster mid-size è degli anni 90 e aveva la ghiera in acciaio. Bella e
 
 ## Come ho trovato il pezzo
 
-La ghiera per la versione da 36 mm è difficile da reperire. Ho impostato degli avvisi e ho aspettato mesi, poi l'ho presa per circa **100 euro** spedita.
+La ghiera per la versione da 36 mm è difficile da reperire. Ho impostato degli avvisi e ho aspettato mesi prima di trovare quella giusta.
 
 ## Come l'ho montata
 

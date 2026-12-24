@@ -36,7 +36,7 @@ Dalle foto me lo aspettavo più impegnativo. Sul mio polso da 16,5 cm calza a pe
 
 ## Bracciale e ghiera
 
-Il bracciale passa **da 20 a 16 mm**, è robusto ma leggero e non tira i peli. È uno dei pochi che riesco a portare d'estate. La ghiera ha un suono bellissimo ed è stata la prima che mio figlio è riuscito a girare: un ricordo che per me vale molto.
+Il bracciale passa **da 20 a 16 mm**, è robusto ma leggero e non tira i peli. È uno dei pochi che riesco a portare d'estate. La ghiera ha un suono bellissimo.
 
 ## Spaceboy o versione classica?
 

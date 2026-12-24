@@ -9,18 +9,18 @@ duration: "PT10M5S"
 thumbnail: "https://i.ytimg.com/vi/g90UPSmXXtI/maxresdefault.jpg"
 tags: ["Rolex","Rolex 1603","Rolex Datejust","Rolex Datejust 1603","Rolex vintage","Rolex review","Rolex unboxing","primo Rolex","Rolex storia","Rolex collezione","Rolex Datejust vintage","Rolex Datejust review","Rolex Datejust storia","Rolex Datejust opinioni","vintage Rolex Datejust"]
 affiliate: false
-excerpt: "Rolex Datejust 1603: il mio primo Rolex è un vintage degli anni 70, e la referenza coincide con la mia data di nascita. Misure, bracciale e impressioni."
+excerpt: "Rolex Datejust 1603: il mio primo Rolex è un vintage degli anni 70 con la ghiera lavorata in acciaio. Misure, bracciale e impressioni."
 ---
 
 <p>In questo video ti porto con me alla scoperta del mio primo Rolex, il Datejust 1603 vintage.<br>
 Un orologio che rappresenta non solo un’icona intramontabile della maison svizzera, ma anche un pezzo di storia dell’orologeria.<br>
 Parleremo del suo design senza tempo, delle caratteristiche uniche del modello 1603 e di cosa significhi avere al polso un Rolex vintage come primo segnatempo della maison.</p>
 
-Rolex Datejust 1603: il mio primo Rolex è un vintage degli anni 70, e la referenza coincide con la mia data di nascita. Misure, bracciale e impressioni.
+Rolex Datejust 1603: il mio primo Rolex è un vintage degli anni 70 con la ghiera lavorata in acciaio. Misure, bracciale e impressioni.
 
-## 1603, come il 16 marzo
+## Perché proprio il 1603
 
-Ero partito con l'idea del 1601. Studiando le varie referenze ho trovato il **1603** e ho capito che era lui: sono nato il 16 marzo. L'ho preso a Milano da un venditore di vintage, dando in permuta un Omega Constellation.
+Ero partito con l'idea del 1601. Studiando le varie referenze ho trovato il **1603** e ho capito che era lui. L'ho preso da un venditore specializzato in vintage.
 
 ## Misure
 
