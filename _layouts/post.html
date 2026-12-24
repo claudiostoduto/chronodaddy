@@ -3,41 +3,50 @@ layout: default
 ---
 <article class="post">
   <header class="post-head">
-    <h1>{{ page.title }}</h1>
-    <div class="meta">
-      <span>{{ page.date | date: "%-d %B %Y" }}</span>
-      {% if page.tags and page.tags.size > 0 %}
-        <span class="sep">·</span>
-        <span>
-          {% for t in page.tags %}
-            <a class="tag" href="{{ '/portfolio/?tag=' | relative_url }}{{ t | url_encode }}">#{{ t }}</a>
-          {% endfor %}
-        </span>
-      {% endif %}
-    </div>
+    <h1>{{ page.title | escape }}</h1>
+    <p class="meta">{% include data-it.html date=page.date %}</p>
   </header>
 
   {% if page.videoId %}
   <div class="video">
     <iframe
-      src="https://www.youtube.com/embed/{{ page.videoId }}"
+      src="https://www.youtube-nocookie.com/embed/{{ page.videoId }}"
       title="{{ page.title | escape }}"
       loading="lazy"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allow="encrypted-media; picture-in-picture"
       allowfullscreen></iframe>
   </div>
   {% endif %}
 
-  {% if page.excerpt %}
-    <p class="lede">{{ page.excerpt | strip_html }}</p>
-  {% endif %}
-
-  <div class="content">
+  <div class="content post-body">
     {{ content }}
+    {% if page.affiliate %}
+    <p class="meta">In qualità di Affiliato Amazon io ricevo un guadagno dagli acquisti idonei.</p>
+    {% endif %}
   </div>
 
   {% if page.youtubeUrl %}
-    <p class="outlink">
-      <a class="btn" href="{{ page.youtubeUrl }}" target="_blank" rel="noopener">Guarda su YouTube</a>
-    </p>
+  <p class="outlink">
+    <a class="btn" href="{{ page.youtubeUrl }}" target="_blank" rel="noopener">Commenta su YouTube</a>
+  </p>
+  {% endif %}
+
+  {% if page.tags.size > 0 %}
+  <p class="tags">
+    {% for t in page.tags %}<a class="pill" href="{{ '/video/' | relative_url }}?tag={{ t | url_encode }}">{{ t | escape }}</a>
+    {% endfor %}
+  </p>
   {% endif %}
 </article>
+
+{% if page.previous or page.next %}
+<section class="band">
+  <h2>Altri video</h2>
+  <div class="video-grid">
+    {% if page.next %}{% include video-card.html post=page.next %}{% endif %}
+    {% if page.previous %}{% include video-card.html post=page.previous %}{% endif %}
+    {% if page.previous.previous %}{% include video-card.html post=page.previous.previous %}{% endif %}
+  </div>
+</section>
+{% endif %}

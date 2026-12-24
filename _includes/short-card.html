@@ -1,0 +1,5 @@
+{%- assign s = include.short -%}
+<a class="short-card" href="https://www.youtube.com/shorts/{{ s.id }}" data-short="{{ s.id }}" target="_blank" rel="noopener">
+  <span class="short-thumb"><img src="{{ s.thumbnail }}" alt="" loading="lazy"><span class="play" aria-hidden="true">▶</span></span>
+  <span class="short-title">{{ s.title | escape }}</span>
+</a>
