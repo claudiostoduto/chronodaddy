@@ -140,7 +140,7 @@ layout: default
       <button type="button" data-dir="1" aria-label="Shorts successivi">›</button>
     </span>
   </div>
-  <div class="shorts-track">
+  <div class="carousel-track">
     {% for s in site.data.shorts limit: 15 %}{% include short-card.html short=s %}{% endfor %}
   </div>
 </section>
