@@ -8,8 +8,8 @@ Rispetto ai primi video del canale ho venduto quasi tutto: della vecchia collezi
 
 - **[Out Of Order Settanta Black](/2026/01/04/out-of-order-settanta-black-il-mio-primo-orologio-in-bronzo/)**: il mio primo orologio in bronzo
 - **[Officine Tecniche Aquas San Felice](/2026/01/11/officine-tecniche-aquas-san-felice-quando-rimani-di-stucco/)**: diver giallo da 300 metri
-- **HTD Aquatic Spaceboy**: non andrà mai via, è legato a un'estate con mio figlio
-- **HTD Tennis**: arancione, eppure lo porto anche in ufficio
+- **HTD Aquatic Spaceboy**: non andrà mai via
+- **HTD Tennis**: arancione, eppure lo porto spesso
 - **HTD Hesagraph Dollarone**: numero 20 di 150
 
 Nella stessa scatola ci sono gli ultimi due Seiko: il Turtle classico e l'[SBTR027 arrivato dal Giappone](/2025/05/26/unboxing-seiko-sbtr027-il-cronografo-elegante-con-dna-sportivo/).
@@ -20,7 +20,7 @@ Nella stessa scatola ci sono gli ultimi due Seiko: il Turtle classico e l'[SBTR0
 - **Breitling Chronomat 81950**
 - **TAG Heuer Aquaracer 43 mm**
 - **[Panerai Luminor PAM00104](/2025/10/05/sono-soddisfatto-panerai-luminor-pam00104/)**
-- **Cartier Tank Vermeil**, che ormai usa soprattutto la mia compagna
+- **Cartier Tank Vermeil**
 - **Omega Speedmaster Reduced** e **Seamaster 300 da 36 mm**
 - **[Rolex Datejust 1603](/2025/10/26/il-mio-primo-rolex-datejust-1603-vintage-storia-e-prime-impressioni/)**
 - **Longines Legend Diver 36 mm**

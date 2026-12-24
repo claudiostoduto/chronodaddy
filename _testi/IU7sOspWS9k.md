@@ -1,8 +1,8 @@
-Hera Veliero HV220: skin diver italiano sottile, con bracciale a chicchi di riso e un legame con la Sicilia. A giugno 2025 era il mio unico microbrand.
+Hera Veliero HV220: skin diver italiano sottile, con bracciale a chicchi di riso e calibro Miyota decorato. A giugno 2025 era il mio unico microbrand.
 
 ## Perché ho scelto proprio lui
 
-Fino a quel momento i microbrand li osservavo senza sentire il bisogno di comprarli. Con il Veliero è stato diverso. Il marchio è siciliano, come mia mamma e la mia compagna, e ho sentito una specie di richiamo. L'ho preso con quadrante e ghiera neri; esiste anche con quadrante blu.
+Fino a quel momento i microbrand li osservavo senza sentire il bisogno di comprarli. Con il Veliero è stato diverso. Il marchio è siciliano e ho sentito una specie di richiamo. L'ho preso con quadrante e ghiera neri; esiste anche con quadrante blu.
 
 ## Misure
 
