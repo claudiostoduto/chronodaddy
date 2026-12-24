@@ -92,10 +92,7 @@ for (const v of ready.filter((v) => !shortIds.has(v.id))) {
   if (!old && fs.existsSync(target)) {
     throw new Error(`Esiste già ${target} per un altro video`);
   }
-  const oldTags = legacy
-    ? (old.text.match(/^tags: \[(.*)\]$/m)?.[1] ?? "").split(",").map((t) => t.trim())
-    : [];
-  const text = renderPost(v, { date, oldTags });
+  const text = renderPost(v, { date });
   if (text === old?.text) continue;
   fs.writeFileSync(target, text);
   count[old ? "aggiornati" : "nuovi"]++;
