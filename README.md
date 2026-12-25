@@ -13,7 +13,7 @@ I prodotti della vetrina Amazon in home si aggiungono e si tolgono in `_data/vet
 
 ## Foto da Instagram
 
-`.github/workflows/instagram.yml` parte due volte al giorno e copia in `assets/instagram/` le ultime foto pubbliche di @chronodaddy, lette da [Behold](https://behold.so) con il codice `instagram_feed` di `_config.yml`. Reel e didascalie restano fuori. Il sito tiene le 12 foto più recenti. Una foto cancellata da Instagram sparisce da sola solo se è tra gli ultimi post: per le più vecchie, togli la sua voce da `_data/instagram.json`.
+`.github/workflows/instagram.yml` parte due volte al giorno (e le foto si controllano anche a ogni giro di `youtube-to-posts.yml`) e copia in `assets/instagram/` le ultime foto pubbliche di @chronodaddy, lette da [Behold](https://behold.so) con il codice `instagram_feed` di `_config.yml`. Reel e didascalie restano fuori. Il sito tiene le 12 foto più recenti. Una foto cancellata da Instagram sparisce da sola solo se è tra gli ultimi post: per le più vecchie, togli la sua voce da `_data/instagram.json`.
 
 ## Annunci su Telegram
 
