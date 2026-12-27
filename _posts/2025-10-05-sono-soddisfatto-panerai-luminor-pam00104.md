@@ -1,6 +1,7 @@
 ---
 title: "Sono soddisfatto? | Panerai Luminor PAM00104"
 date: 2025-10-05
+last_modified_at: 2026-12-24
 auto: true
 videoId: "MjqtssT3C48"
 youtubeUrl: "https://www.youtube.com/watch?v=MjqtssT3C48"

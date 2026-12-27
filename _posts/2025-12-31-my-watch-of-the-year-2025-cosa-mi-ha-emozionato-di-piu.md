@@ -1,6 +1,7 @@
 ---
 title: "My watch of the year 2025 ⌚ | Cosa mi ha emozionato di più?"
 date: 2025-12-31
+last_modified_at: 2026-12-24
 auto: true
 videoId: "sKu6p0sAYBQ"
 youtubeUrl: "https://www.youtube.com/watch?v=sKu6p0sAYBQ"

@@ -1,6 +1,7 @@
 ---
 title: "HTD Hesagraph Cannoli: finalmente un pezzetto di storia in collezione | unboxing"
 date: 2026-02-24
+last_modified_at: 2026-12-24
 auto: true
 videoId: "h_08kggX8i8"
 youtubeUrl: "https://www.youtube.com/watch?v=h_08kggX8i8"

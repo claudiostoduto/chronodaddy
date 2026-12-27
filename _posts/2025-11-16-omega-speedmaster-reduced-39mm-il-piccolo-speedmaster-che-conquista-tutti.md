@@ -1,6 +1,7 @@
 ---
 title: "Omega Speedmaster Reduced 39mm – Il “piccolo” Speedmaster che conquista tutti!"
 date: 2025-11-16
+last_modified_at: 2026-12-24
 auto: true
 videoId: "v8uPUfwQ7-k"
 youtubeUrl: "https://www.youtube.com/watch?v=v8uPUfwQ7-k"

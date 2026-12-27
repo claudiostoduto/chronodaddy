@@ -1,6 +1,7 @@
 ---
 title: "Al quarzo, sottile e diverso | A.b.art Freiburg 101 Jump Date"
 date: 2026-10-25
+last_modified_at: 2026-12-24
 auto: true
 videoId: "LThilFAfnE4"
 youtubeUrl: "https://www.youtube.com/watch?v=LThilFAfnE4"

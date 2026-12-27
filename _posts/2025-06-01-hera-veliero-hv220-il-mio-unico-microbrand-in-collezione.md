@@ -1,6 +1,7 @@
 ---
 title: "Hera Veliero HV220 - Il mio unico microbrand in collezione"
 date: 2025-06-01
+last_modified_at: 2026-12-24
 auto: true
 videoId: "IU7sOspWS9k"
 youtubeUrl: "https://www.youtube.com/watch?v=IU7sOspWS9k"

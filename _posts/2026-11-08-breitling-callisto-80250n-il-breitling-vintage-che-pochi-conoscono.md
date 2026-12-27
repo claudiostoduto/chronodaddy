@@ -1,6 +1,7 @@
 ---
 title: "Breitling Callisto 80250N: il Breitling vintage che pochi conoscono!"
 date: 2026-11-08
+last_modified_at: 2026-12-24
 auto: true
 videoId: "NotPpHW6swU"
 youtubeUrl: "https://www.youtube.com/watch?v=NotPpHW6swU"

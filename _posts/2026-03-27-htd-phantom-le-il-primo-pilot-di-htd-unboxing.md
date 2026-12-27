@@ -1,6 +1,7 @@
 ---
 title: "HTD Phantom L.E. il primo pilot di HTD | Unboxing"
 date: 2026-03-27
+last_modified_at: 2026-12-24
 auto: true
 videoId: "s-En_yp2CRc"
 youtubeUrl: "https://www.youtube.com/watch?v=s-En_yp2CRc"

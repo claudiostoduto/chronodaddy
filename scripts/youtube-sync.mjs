@@ -12,7 +12,7 @@
  */
 import fs from "node:fs";
 import path from "node:path";
-import { cleanTitle, bestThumb, renderPost, romeDate, slugify } from "./youtube-text.mjs";
+import { cleanTitle, bestThumb, romeDate, slugify, updatePost } from "./youtube-text.mjs";
 
 const { YT_API_KEY: apiKey, YT_CHANNEL_ID: channelId } = process.env;
 if (!apiKey || !channelId) {
@@ -96,7 +96,7 @@ for (const v of ready.filter((v) => !shortIds.has(v.id))) {
   }
   const extraFile = path.join(TEXTS, `${v.id}.md`);
   const extra = fs.existsSync(extraFile) ? fs.readFileSync(extraFile, "utf8") : "";
-  const text = renderPost(v, { date, extra });
+  const text = updatePost(v, { date, extra, old: old?.text, today: romeDate(new Date()) });
   if (text === old?.text) continue;
   fs.writeFileSync(target, text);
   count[old ? "aggiornati" : "nuovi"]++;

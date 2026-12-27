@@ -1,6 +1,7 @@
 ---
 title: "Cinturino pessimo, proviamo delle alternative | Omega x Swatch Mission to the Moon"
 date: 2026-10-18
+last_modified_at: 2026-12-24
 auto: true
 videoId: "79D-kGaEraQ"
 youtubeUrl: "https://www.youtube.com/watch?v=79D-kGaEraQ"

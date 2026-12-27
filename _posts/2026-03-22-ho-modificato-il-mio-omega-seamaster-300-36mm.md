@@ -1,6 +1,7 @@
 ---
 title: "Ho modificato il mio Omega Seamaster 300 36mm"
 date: 2026-03-22
+last_modified_at: 2026-12-24
 auto: true
 videoId: "dImIN5hgToQ"
 youtubeUrl: "https://www.youtube.com/watch?v=dImIN5hgToQ"

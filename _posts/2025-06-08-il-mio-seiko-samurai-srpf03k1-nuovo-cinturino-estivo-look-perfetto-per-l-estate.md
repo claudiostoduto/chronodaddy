@@ -1,6 +1,7 @@
 ---
 title: "Il mio 👉 Seiko Samurai SRPF03K1 | Nuovo Cinturino Estivo Look Perfetto per l’Estate 2025"
 date: 2025-06-08
+last_modified_at: 2026-12-24
 auto: true
 videoId: "kYFEMpaMG74"
 youtubeUrl: "https://www.youtube.com/watch?v=kYFEMpaMG74"
