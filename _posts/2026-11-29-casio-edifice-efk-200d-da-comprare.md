@@ -1,6 +1,7 @@
 ---
 title: "Casio Edifice EFK-200D: DA COMPRARE"
 date: 2026-11-29
+last_modified_at: 2026-12-24
 auto: true
 videoId: "H7iKItlIQ10"
 youtubeUrl: "https://www.youtube.com/watch?v=H7iKItlIQ10"

@@ -1,6 +1,7 @@
 ---
 title: "Zenith Sporto GR 720003 | Un gioiello vintage sottovalutato"
 date: 2026-09-20
+last_modified_at: 2026-12-24
 auto: true
 videoId: "fNqSeSdFsv8"
 youtubeUrl: "https://www.youtube.com/watch?v=fNqSeSdFsv8"

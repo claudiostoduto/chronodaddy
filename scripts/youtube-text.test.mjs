@@ -57,3 +57,18 @@ test("testo scritto a mano: resta sotto la descrizione e diventa il riassunto", 
   assert.match(out, /<p>Descrizione\.<\/p>\n\nIntro con \[link\]\(\/video\/\)[^]*\n\n## Misure\n/);
   assert.ok(!out.includes("{{"));
 });
+
+test("data di modifica: cambia solo quando cambia il testo", () => {
+  const v = video({ title: "Prova", description: "Testo.", tags: ["Seiko"] });
+  const first = y.updatePost(v, { date: "2026-01-01", today: "2026-02-01" });
+  assert.doesNotMatch(first, /last_modified_at/);
+
+  const edited = y.updatePost(v, { date: "2026-01-01", extra: "Nuovo.", old: first, today: "2026-02-01" });
+  assert.match(edited, /^last_modified_at: 2026-02-01$/m);
+
+  const later = { date: "2026-01-01", extra: "Nuovo.", old: edited, today: "2026-03-01" };
+  assert.equal(y.updatePost(v, later), edited);
+
+  const retagged = video({ title: "Prova", description: "Testo.", tags: ["Seiko", "Diver"] });
+  assert.match(y.updatePost(retagged, later), /^last_modified_at: 2026-02-01$/m);
+});

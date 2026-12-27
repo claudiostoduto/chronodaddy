@@ -1,6 +1,7 @@
 ---
 title: "Seiko 5 38mm SRPK29K1, il piccolo diver dimenticato da molti"
 date: 2026-03-08
+last_modified_at: 2026-12-24
 auto: true
 videoId: "o4CxQjrjbLg"
 youtubeUrl: "https://www.youtube.com/watch?v=o4CxQjrjbLg"

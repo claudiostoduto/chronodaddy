@@ -145,7 +145,7 @@ export const romeDate = (iso) =>
 // Una stringa JSON è anche una stringa YAML valida: virgolette ed emoji non rompono più il post.
 export function frontMatter(fields) {
   const body = Object.entries(fields)
-    .map(([k, v]) => `${k}: ${k === "date" ? v : JSON.stringify(v)}`)
+    .map(([k, v]) => `${k}: ${k === "date" || k === "last_modified_at" ? v : JSON.stringify(v)}`)
     .join("\n");
   return `---\n${body}\n---\n`;
 }
@@ -158,7 +158,7 @@ export function readExtra(markdown = "") {
 }
 
 /** Il file completo di un video. `extra` è il testo di _testi/<videoId>.md, se c'è. */
-export function renderPost(video, { date, extra = "" }) {
+export function renderPost(video, { date, extra = "", modified = "" }) {
   const s = video.snippet;
   const paragraphs = cleanDescription(s.description ?? "");
   const { body, intro } = readExtra(extra);
@@ -168,6 +168,7 @@ export function renderPost(video, { date, extra = "" }) {
     frontMatter({
       title,
       date,
+      ...(modified && { last_modified_at: modified }),
       auto: true,
       videoId: video.id,
       youtubeUrl: `https://www.youtube.com/watch?v=${video.id}`,
@@ -179,4 +180,18 @@ export function renderPost(video, { date, extra = "" }) {
       excerpt: makeExcerpt(intro ? [[intro]] : paragraphs, title),
     }) + `\n${html}\n`
   );
+}
+
+// Tag, foto e durata non cambiano quello che si legge nell'articolo.
+const readable = (text) => text.replace(/^(last_modified_at|tags|thumbnail|duration): .*\n/gm, "");
+
+/**
+ * Come renderPost, ma tiene la data di modifica che finisce nella sitemap:
+ * passa a `today` solo se è cambiato il testo o il titolo, altrimenti resta quella di prima.
+ */
+export function updatePost(video, { date, extra = "", old = "", today }) {
+  const before = old.match(/^last_modified_at: (.+)$/m)?.[1] ?? "";
+  const same = renderPost(video, { date, extra, modified: before });
+  if (!old || readable(same) === readable(old)) return same;
+  return renderPost(video, { date, extra, modified: today });
 }

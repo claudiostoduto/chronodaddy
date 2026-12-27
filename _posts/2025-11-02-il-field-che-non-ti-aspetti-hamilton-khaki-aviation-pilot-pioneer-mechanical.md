@@ -1,6 +1,7 @@
 ---
 title: "Il field che non ti aspetti | Hamilton Khaki Aviation Pilot Pioneer Mechanical ✈️"
 date: 2025-11-02
+last_modified_at: 2026-12-24
 auto: true
 videoId: "Hn5jgUVo9LQ"
 youtubeUrl: "https://www.youtube.com/watch?v=Hn5jgUVo9LQ"

@@ -1,6 +1,7 @@
 ---
 title: "Ho trovato l'alternativa al Reverso | Eterna-Matic Les Historiques 1935"
 date: 2026-06-21
+last_modified_at: 2026-12-24
 auto: true
 videoId: "vFAy--8xpJs"
 youtubeUrl: "https://www.youtube.com/watch?v=vFAy--8xpJs"

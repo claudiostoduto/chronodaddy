@@ -2,6 +2,7 @@
 title: Media kit
 subtitle: Dati, formati e contatti per collaborazioni.
 permalink: /media-kit/
+last_modified_at: 2026-09-15
 ---
 
 <div class="card">

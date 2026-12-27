@@ -1,6 +1,7 @@
 ---
 title: "Jubilee o Oyster? Ho trasformato il mio Rolex Datejust 1603 e vi mostro il risultato"
 date: 2026-09-13
+last_modified_at: 2026-12-24
 auto: true
 videoId: "P3Y_RChrDCo"
 youtubeUrl: "https://www.youtube.com/watch?v=P3Y_RChrDCo"

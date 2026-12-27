@@ -99,6 +99,7 @@
     "description": {{ page.excerpt | strip_html | strip | jsonify }},
     "image": [{{ page.thumbnail | jsonify }}],
     "datePublished": {{ page.publishedAt | jsonify }},
+    {% if page.last_modified_at %}"dateModified": {{ page.last_modified_at | date: "%Y-%m-%d" | jsonify }},{% endif %}
     "inLanguage": "it",
     "keywords": {{ page.tags | join: ", " | jsonify }},
     "mainEntityOfPage": {{ page.url | absolute_url | jsonify }},

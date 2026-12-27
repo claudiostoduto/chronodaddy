@@ -1,6 +1,7 @@
 ---
 title: "Due leggende dei diver a confronto | Seiko Turtle vs Citizen Aqualand JP2000"
 date: 2026-09-27
+last_modified_at: 2026-12-24
 auto: true
 videoId: "BX8KCENJniQ"
 youtubeUrl: "https://www.youtube.com/watch?v=BX8KCENJniQ"

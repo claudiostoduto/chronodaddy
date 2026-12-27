@@ -2,6 +2,7 @@
 title: Contatti
 subtitle: Scrivimi per proposte, partnership o richieste media.
 permalink: /contatti/
+last_modified_at: 2026-02-19
 ---
 
 <div class="card">

@@ -1,6 +1,7 @@
 ---
 title: "Unboxing Seiko SBTR027 – Il Cronografo Elegante con DNA Sportivo"
 date: 2025-05-26
+last_modified_at: 2026-12-24
 auto: true
 videoId: "w3GoYpXXRXo"
 youtubeUrl: "https://www.youtube.com/watch?v=w3GoYpXXRXo"

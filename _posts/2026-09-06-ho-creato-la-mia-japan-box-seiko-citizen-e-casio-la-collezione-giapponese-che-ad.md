@@ -1,6 +1,7 @@
 ---
 title: "Ho creato la mia Japan Box: Seiko, Citizen e Casio | La collezione giapponese che adoro"
 date: 2026-09-06
+last_modified_at: 2026-12-24
 auto: true
 videoId: "qsDWW6sCSgw"
 youtubeUrl: "https://www.youtube.com/watch?v=qsDWW6sCSgw"

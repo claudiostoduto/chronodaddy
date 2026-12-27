@@ -1,6 +1,7 @@
 ---
 title: "I miei orologi GMT preferiti: Seiko 5 Sport GMT e Yema Superman 500 GMT"
 date: 2025-05-04
+last_modified_at: 2026-12-24
 auto: true
 videoId: "1wcOhCeGDts"
 youtubeUrl: "https://www.youtube.com/watch?v=1wcOhCeGDts"

@@ -1,6 +1,7 @@
 ---
 title: "SEIKO SKX011: Il Mio Orologio Preferito – Ecco Perché lo Amo!"
 date: 2025-07-06
+last_modified_at: 2026-12-24
 auto: true
 videoId: "rCkftwpk2WU"
 youtubeUrl: "https://www.youtube.com/watch?v=rCkftwpk2WU"

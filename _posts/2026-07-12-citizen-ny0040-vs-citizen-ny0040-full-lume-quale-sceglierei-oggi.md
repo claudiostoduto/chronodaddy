@@ -1,6 +1,7 @@
 ---
 title: "Citizen NY0040 vs Citizen NY0040 Full Lume | Quale sceglierei oggi?"
 date: 2026-07-12
+last_modified_at: 2026-12-24
 auto: true
 videoId: "g2_t70sM6Qs"
 youtubeUrl: "https://www.youtube.com/watch?v=g2_t70sM6Qs"

@@ -1,6 +1,7 @@
 ---
 title: "Seiko 5 SRPJ81K1: il field compatto che merita attenzione!"
 date: 2026-11-15
+last_modified_at: 2026-12-24
 auto: true
 videoId: "NVi0ttrIBRU"
 youtubeUrl: "https://www.youtube.com/watch?v=NVi0ttrIBRU"

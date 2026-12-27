@@ -1,6 +1,7 @@
 ---
 title: "3 Watch collection 500€: HTD Aquatic, Moonswatch Mercury e King Seiko 5626"
 date: 2025-08-31
+last_modified_at: 2026-12-24
 auto: true
 videoId: "8e9P-f0_LC0"
 youtubeUrl: "https://www.youtube.com/watch?v=8e9P-f0_LC0"

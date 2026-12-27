@@ -1,6 +1,7 @@
 ---
 title: "Ho rinnovato il mio SEIKO SPB053J1 con meno di 20 euro"
 date: 2025-05-11
+last_modified_at: 2026-12-24
 auto: true
 videoId: "qPLDSfaH36M"
 youtubeUrl: "https://www.youtube.com/watch?v=qPLDSfaH36M"

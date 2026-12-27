@@ -1,6 +1,7 @@
 ---
 title: "Seiko SRPE45J1: come cambia con un nuovo cinturino | Più versatile e ancora più iconico!"
 date: 2025-06-29
+last_modified_at: 2026-12-24
 auto: true
 videoId: "ZnR7tZ-oEwU"
 youtubeUrl: "https://www.youtube.com/watch?v=ZnR7tZ-oEwU"

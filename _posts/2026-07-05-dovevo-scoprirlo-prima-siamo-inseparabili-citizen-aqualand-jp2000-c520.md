@@ -1,6 +1,7 @@
 ---
 title: "Dovevo scoprirlo prima, siamo inseparabili | Citizen Aqualand JP2000 C520"
 date: 2026-07-05
+last_modified_at: 2026-12-24
 auto: true
 videoId: "jQ1iriGWNdc"
 youtubeUrl: "https://www.youtube.com/watch?v=jQ1iriGWNdc"

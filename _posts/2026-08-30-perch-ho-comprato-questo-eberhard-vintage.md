@@ -1,6 +1,7 @@
 ---
 title: "Perché ho comprato questo Eberhard Vintage"
 date: 2026-08-30
+last_modified_at: 2026-12-24
 auto: true
 videoId: "OGLBQqvUqWE"
 youtubeUrl: "https://www.youtube.com/watch?v=OGLBQqvUqWE"
