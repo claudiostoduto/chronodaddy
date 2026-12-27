@@ -38,6 +38,15 @@ test("i due messaggi sono diversi e il testo è protetto", () => {
   assert.equal(s.text, '⌚ <b>Orologio del Giorno</b>\n\nSeiko &lt;5&gt; &amp; co.\n\nUno.\n\nDue.\n\n<a href="https://www.youtube.com/shorts/abc">Guarda lo Short</a>');
   const l = t.message(v, "video");
   assert.ok(l.text.startsWith("🎬") && l.text.includes("watch?v=abc") && !l.text.includes("Due."));
+  assert.equal(s.photo, "");
+});
+
+test("il video completo ha la copertina e sta nel limite di Telegram per le foto", () => {
+  const v = video("abc", { title: "T".repeat(100), description: "parola ".repeat(500) });
+  v.snippet.thumbnails = { high: { url: "h" }, maxres: { url: "m" } };
+  const l = t.message(v, "video");
+  assert.equal(l.photo, "m");
+  assert.ok(l.text.replace(/<[^>]+>/g, "").length <= 1024);
 });
 
 test("la domenica aspetta le 19:30 italiane, d'inverno e d'estate", () => {

@@ -47,6 +47,20 @@ async function telegram(method, body) {
   throw err;
 }
 
+/** Pubblica con la copertina; se Telegram la rifiuta, il messaggio parte comunque con il solo testo. */
+async function publish({ photo, ...msg }) {
+  if (photo) {
+    try {
+      const { text: caption, parse_mode } = msg;
+      return await telegram("sendPhoto", { chat_id: chat, photo, caption, parse_mode });
+    } catch (err) {
+      if (!err.refused) throw err; // forse è partito: non va mandato due volte
+      console.error(`⚠️ ${err.message}: pubblico senza copertina.`);
+    }
+  }
+  return telegram("sendMessage", { chat_id: chat, ...msg });
+}
+
 async function youtube(resource, params) {
   const url = new URL(`https://www.googleapis.com/youtube/v3/${resource}`);
   for (const [k, v] of Object.entries({ ...params, key: apiKey })) url.searchParams.set(k, v);
@@ -105,7 +119,8 @@ async function announceNew() {
     state.sent.push(video.id);
     await save(state, `chore: announce ${video.id} on Telegram`);
     try {
-      await telegram("sendMessage", { chat_id: chat, ...message(video, kind) });
+      const post = await publish(message(video, kind));
+      console.log(`✅ Annunciato ${kind}: ${video.id} (messaggio ${post.message_id})`);
     } catch (err) {
       if (err.refused) {
         state.sent = state.sent.filter((id) => id !== video.id);
@@ -113,7 +128,6 @@ async function announceNew() {
       }
       throw err;
     }
-    console.log(`✅ Annunciato ${kind}: ${video.id}`);
     videoSent ||= kind === "video";
   }
   return videoSent;

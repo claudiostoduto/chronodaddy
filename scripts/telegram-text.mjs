@@ -2,7 +2,7 @@
  * Regole e testi degli annunci sul canale Telegram.
  * Stanno separati dall'invio per poterli provare con `npm test`.
  */
-import { cleanDescription, cleanTitle, isoToSeconds } from "./youtube-text.mjs";
+import { bestThumb, cleanDescription, cleanTitle, isoToSeconds } from "./youtube-text.mjs";
 
 const HOUR = 3600e3;
 /** Un video più vecchio di così non è più una novità: non si annuncia. */
@@ -39,7 +39,10 @@ export function toAnnounce(videos, shortIds, state, now) {
     .sort((a, b) => a.video.snippet.publishedAt.localeCompare(b.video.snippet.publishedAt));
 }
 
-/** Il messaggio da passare a sendMessage (senza il canale). */
+/**
+ * Il messaggio da pubblicare (senza il canale). `photo` è la copertina del video completo:
+ * viene annunciato appena esce, quando Telegram può non riuscire ancora a creare l'anteprima del link.
+ */
 export function message(video, kind) {
   const title = cleanTitle(video.snippet.title);
   // le righe con un link (per esempio Amazon) restano su YouTube
@@ -68,6 +71,7 @@ export function message(video, kind) {
     ];
   }
   return {
+    photo: kind === "video" ? bestThumb(video.snippet.thumbnails) : "",
     text: parts.filter(Boolean).join("\n\n"),
     parse_mode: "HTML",
     link_preview_options: { url, prefer_large_media: true },
