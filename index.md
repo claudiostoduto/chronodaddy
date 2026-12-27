@@ -2,7 +2,8 @@
 layout: default
 ---
 
-<div class="grid cols-2">
+<div class="grid cols-2 home-top">
+  <div class="home-main">
   <section class="card">
     <h1 class="h1">Chronodaddy</h1>
     <p class="subtitle">Recensioni, confronti e collezioni di orologi, provati su un polso da 16,5 cm.</p>
@@ -29,6 +30,9 @@ layout: default
       &nbsp; <a class="btn" href="{{ '/media-kit/' | relative_url }}">Media kit</a>
     </p>
   </section>
+
+  {% include banner-guida.html %}
+  </div>
 
   <aside class="card">
     <img class="sidebar-logo" src="{{ site.logo_image | relative_url }}" alt="Chronodaddy">

@@ -480,3 +480,25 @@ hr{border:0;border-top:1px solid var(--line);margin:18px 0}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .site-head .head-inner{padding-left:18px;padding-right:18px}
 .grid.cols-2{align-items:start}
+
+/* ===== Banner della guida per polsi piccoli (home) ===== */
+@font-face{font-family:'Barlow Condensed';font-weight:700;font-display:swap;src:url(../caratteri/barlow-condensed-latin-700-normal.woff2) format('woff2')}
+.grid.home-top{align-items:stretch}
+.home-main{display:flex;flex-direction:column;gap:16px;min-width:0}
+.guida-banner{
+  position:relative;flex:1 0 auto;min-height:90px;max-height:200px;overflow:hidden;
+  display:flex;align-items:center;gap:16px;padding:0 18px;
+  background:#0b5563;color:#fff;border-radius:18px;text-decoration:none;
+}
+.guida-orologio{flex:none;width:90px;height:90px;overflow:visible}
+.guida-testo{flex:1;min-width:0;padding:12px 0;font-size:14px;line-height:1.4}
+.guida-testo strong{display:block;margin-bottom:3px;font:700 27px/1.05 'Barlow Condensed',Impact,sans-serif}
+.guida-vai{flex:none;padding:9px 13px;border-radius:12px;background:#fff;color:#0b5563;font-size:14px;font-weight:800}
+.guida-banner:hover .guida-vai{background:#f7f4ea}
+@media(max-width:560px){
+  .guida-banner{flex-wrap:nowrap;gap:12px;padding:0 14px;max-height:none}
+  .guida-orologio{width:74px;height:74px}
+  .guida-testo strong{font-size:25px}
+  .guida-vai{display:none}
+  .guida-testo::after{content:"Apri la guida";display:block;margin-top:5px;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+}
