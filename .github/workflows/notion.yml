@@ -1,0 +1,71 @@
+name: Notion → Blog
+
+on:
+  schedule:
+    - cron: "9,19,29,39,49,59 * * * *"
+  push:
+    branches: [main]
+    paths: ["_blog/**"]
+  workflow_dispatch:
+
+# Una pubblicazione per volta: due insieme pubblicherebbero lo stesso articolo.
+concurrency:
+  group: notion-${{ github.event_name == 'push' && github.run_id || 'pubblica' }}
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  pubblica:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: pip install --quiet pyyaml==6.0.2 pillow==11.3.0 pillow-heif==1.1.0
+      - name: Leggi da Notion
+        id: notion
+        run: python3 scripts/notion_blog.py pubblica
+      - name: Carica gli articoli
+        id: carica
+        run: |
+          mkdir -p assets/blog
+          git add _blog assets/blog
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit --quiet -m "Aggiorna gli articoli da Notion"
+          git push || { git pull --rebase && git push; }  # Il push aggiorna anche il sito.
+          echo "nuovo=true" >> "$GITHUB_OUTPUT"
+      - name: Aggiorna lo Stato in Notion
+        run: python3 scripts/notion_blog.py conferma
+      - name: Annuncia su Telegram
+        if: steps.carica.outputs.nuovo == 'true' && steps.notion.outputs.condividi != ''
+        env:
+          ARTICOLI: ${{ steps.notion.outputs.condividi }}
+        run: |
+          for articolo in $ARTICOLI; do
+            gh workflow run condividi-blog.yml -R "$GITHUB_REPOSITORY" -f post="$articolo" -f prova=false
+          done
+
+  # Gli articoli caricati direttamente su GitHub o modificati lì vengono copiati in Notion.
+  importa:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+      PRIMA: ${{ github.event.before }}
+      DOPO: ${{ github.sha }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: pip install --quiet pyyaml==6.0.2
+      - run: python3 scripts/notion_blog.py importa

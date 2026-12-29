@@ -1,0 +1,30 @@
+name: Blog → Telegram
+
+on:
+  workflow_dispatch:
+    inputs:
+      post:
+        description: "Percorso dell'articolo, per esempio _blog/2027-01-10-titolo.md"
+        required: true
+      prova:
+        description: "Solo prova: mostra il testo senza pubblicare"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  condividi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: pip install --quiet pyyaml==6.0.2
+      - run: python3 scripts/condividi_blog.py
+        env:
+          POST: ${{ inputs.post }}
+          PROVA: ${{ inputs.prova }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}

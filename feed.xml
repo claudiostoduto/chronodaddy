@@ -7,7 +7,7 @@ layout: null
     <title>{{ site.title }}</title>
     <link>{{ site.url }}{{ site.baseurl }}</link>
     <description>{{ site.description }}</description>
-    {% for post in site.posts limit: 20 %}
+    {% assign articoli = site.posts | concat: site.blog | sort: "date" | reverse %}{% for post in articoli limit: 20 %}
     <item>
       <title>{{ post.title | xml_escape }}</title>
       <link>{{ site.url }}{{ site.baseurl }}{{ post.url }}</link>

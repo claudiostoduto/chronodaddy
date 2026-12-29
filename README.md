@@ -12,6 +12,15 @@ Sito Jekyll pubblicato con GitHub Pages. Si aggiorna da solo dal canale YouTube.
 
 I prodotti della vetrina Amazon in home si aggiungono e si tolgono in `_data/vetrina.yml`: le istruzioni sono in cima al file. Niente prezzi e niente foto prese da Amazon.
 
+## Blog
+
+Gli articoli del blog si scrivono in Notion, nel database «Blog Chronodaddy», con lo stesso metodo di nomar.in: lo Stato «Da pubblicare» manda l'articolo sul sito, «Da ritirare» lo toglie.
+
+- `.github/workflows/notion.yml` controlla Notion più volte all'ora ed esegue `scripts/notion_blog.py`, che scrive in `_blog/` e in `assets/blog/`. Un articolo modificato qui su GitHub viene copiato in Notion.
+- Un articolo nuovo viene annunciato su Telegram da `.github/workflows/condividi-blog.yml`.
+- Serve il secret `NOTION_TOKEN`: il token di una connessione interna di Notion con accesso al database. Senza, non parte nulla.
+- I file di `_blog/` che iniziano con `_` sono bozze ignorate dal sito.
+
 ## Foto da Instagram
 
 `.github/workflows/instagram.yml` parte due volte al giorno (e le foto si controllano anche a ogni giro di `youtube-to-posts.yml`) e copia in `assets/instagram/` le ultime foto pubbliche di @chronodaddy, lette da [Behold](https://behold.so) con il codice `instagram_feed` di `_config.yml`. Reel e didascalie restano fuori. Il sito tiene le 12 foto più recenti. Una foto cancellata da Instagram sparisce da sola solo se è tra gli ultimi post: per le più vecchie, togli la sua voce da `_data/instagram.json`.

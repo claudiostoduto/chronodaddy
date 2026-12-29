@@ -1,0 +1,7 @@
+{%- assign p = include.post -%}
+<a class="video-card" href="{{ p.url | relative_url }}">
+  <img src="{{ p.thumbnail | default: site.logo_image | relative_url }}" alt="" width="640" height="360" loading="lazy">
+  <h3>{{ p.title | escape }}</h3>
+  <span class="meta">{% include data-it.html date=p.date %}{% if p.category %} · {{ p.category | escape }}{% endif %}</span>
+  {% if p.excerpt %}<p class="meta blog-sommario">{{ p.excerpt | strip_html | truncate: 155 | escape }}</p>{% endif %}
+</a>
