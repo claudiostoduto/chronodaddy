@@ -4,21 +4,9 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
 
-  {%- comment -%} Immagine principale (serve anche per OG) {%- endcomment -%}
-  {%- assign merc_img = nil -%}
-  {%- if page.layout == "mercatino" -%}
-    {%- if page.cover and page.cover != "" -%}
-      {%- assign merc_img = page.cover -%}
-    {%- elsif page.gallery and page.gallery.size > 0 -%}
-      {%- assign merc_img = page.gallery[0] -%}
-    {%- endif -%}
-  {%- endif -%}
-
   {%- comment -%} TITLE (uno solo) {%- endcomment -%}
   <title>
-    {%- if page.layout == "mercatino" and page.seo_title -%}
-      {{ page.seo_title }}
-    {%- elsif page.title -%}
+    {%- if page.title -%}
       {{ page.title }} · {{ site.title }}
     {%- else -%}
       {{ site.title }}
@@ -26,51 +14,26 @@
   </title>
 
   {%- comment -%} DESCRIPTION (una sola) {%- endcomment -%}
-  <meta name="description" content="{% if page.layout == 'mercatino' and page.seo_description %}{{ page.seo_description | strip_html | escape }}{% elsif page.excerpt %}{{ page.excerpt | strip_html | strip_newlines | truncate: 160 | escape }}{% else %}{{ site.description | escape }}{% endif %}" />
+  <meta name="description" content="{% if page.excerpt %}{{ page.excerpt | strip_html | strip_newlines | truncate: 160 | escape }}{% else %}{{ site.description | escape }}{% endif %}" />
 
   <link rel="canonical" href="{{ page.url | absolute_url }}" />
 
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}" />
   <link rel="alternate" type="application/rss+xml" title="{{ site.title }} RSS" href="{{ '/feed.xml' | relative_url }}">
 
-  {%- comment -%} Robots per venduti {%- endcomment -%}
-  {% if page.layout == "mercatino" and page.status == "venduto" %}
-    <meta name="robots" content="noindex,follow">
-  {% endif %}
-
   {%- comment -%} OpenGraph / Twitter {%- endcomment -%}
   <meta property="og:title" content="{% if page.title %}{{ page.title | escape }}{% else %}{{ site.title | escape }}{% endif %}">
-  <meta property="og:description" content="{% if page.layout == 'mercatino' and page.seo_description %}{{ page.seo_description | strip_html | escape }}{% elsif page.excerpt %}{{ page.excerpt | strip_html | truncate: 160 | escape }}{% else %}{{ site.description | escape }}{% endif %}">
+  <meta property="og:description" content="{% if page.excerpt %}{{ page.excerpt | strip_html | truncate: 160 | escape }}{% else %}{{ site.description | escape }}{% endif %}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
-  <meta property="og:type" content="{% if page.layout == 'mercatino' %}product{% elsif page.videoId or page.layout == 'blog-post' %}article{% else %}website{% endif %}">
+  <meta property="og:type" content="{% if page.videoId or page.layout == 'blog-post' %}article{% else %}website{% endif %}">
   {%- if page.layout == "blog-post" %}
   <meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
   {%- endif %}
   <meta property="og:site_name" content="{{ site.title | escape }}">
   <meta property="og:locale" content="it_IT">
-  {%- assign og_img = merc_img | default: page.thumbnail | default: site.logo_image %}
+  {%- assign og_img = page.thumbnail | default: site.logo_image %}
   <meta property="og:image" content="{{ og_img | absolute_url }}">
   <meta name="twitter:card" content="summary_large_image">
-
-  {%- comment -%} JSON-LD solo per mercatino {%- endcomment -%}
-  {% if page.layout == "mercatino" %}
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    "name": {{ page.title | jsonify }},
-    "image": [{% if merc_img %}{{ merc_img | absolute_url | jsonify }}{% endif %}],
-    "sku": {{ page.ref | default: page.slug | default: page.name | jsonify }},
-    "offers": {
-      "@type": "Offer",
-      "url": {{ page.url | absolute_url | jsonify }},
-      "priceCurrency": {{ page.currency | default: "EUR" | jsonify }},
-      "price": {{ page.price_value | default: page.price | jsonify }},
-      "availability": "{% if page.status == 'venduto' %}https://schema.org/OutOfStock{% else %}https://schema.org/InStock{% endif %}"
-    }
-  }
-  </script>
-  {% endif %}
 
 {%- comment -%} SEO Blog (solo per layout blog-post) {%- endcomment -%}
 {% if page.layout == "blog-post" %}

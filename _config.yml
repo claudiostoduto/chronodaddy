@@ -28,9 +28,6 @@ collections:
   pages:
     output: true
     permalink: /:name/
-  mercatino:
-    output: true
-    permalink: /mercatino/:name/
   blog:
     output: true
     permalink: /blog/:name/
